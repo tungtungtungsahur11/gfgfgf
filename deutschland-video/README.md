@@ -10,7 +10,7 @@ Gebaut mit **Remotion (React + TypeScript)**, lokaler **Coqui-TTS-Sprecherstimme
 | Länge | ≈ 120 s (Länge folgt automatisch der Sprecherspur) |
 | Video / Audio | H.264 High Profile, yuv420p · AAC 320 kbit/s, 48 kHz, −14 LUFS |
 | Sprache | Deutsch, männlicher Sprecher, wortgenau synchronisierte Untertitel |
-| Ergebnis | `out/deutschland-wendepunkt.mp4` (+ `out/cover.jpg`) |
+| Ergebnis | `out/deutschland-wendepunkt.mp4` (+ `out/cover.jpg`); fertige Fassung liegt in `release/` |
 
 ## Schnellstart
 
