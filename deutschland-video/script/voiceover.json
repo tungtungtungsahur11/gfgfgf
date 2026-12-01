@@ -1,0 +1,188 @@
+{
+  "_doc": [
+    "Sprechertext je Szene. Markup fuer Untertitel:",
+    "  [Anzeige|Gesprochen|farbe]  -> Untertitel zeigt 'Anzeige', TTS spricht 'Gesprochen' (z. B. Zahlen).",
+    "  *Wort*  -> rot hervorgehoben (negative Entwicklung)",
+    "  ^Wort^  -> gold hervorgehoben (historische Staerke / Schluesselbegriff)",
+    "  +Wort+  -> gruen hervorgehoben (positive Entwicklung)",
+    "  farbe in [...]: r | g | y (gold) | w",
+    "pauseAfter: Pause in Sekunden nach dem Satz (Dramaturgie)."
+  ],
+  "lengthScale": 1.01,
+  "sentenceGap": 0.24,
+  "sceneGap": 0.4,
+  "scenes": [
+    {
+      "id": "hook",
+      "title": "Der Hook",
+      "minDuration": 6,
+      "leadIn": 0.45,
+      "sentences": [
+        {
+          "text": "Deutschland galt jahrzehntelang als ^wirtschaftlicher^ ^Motor^ Europas."
+        },
+        {
+          "text": "Doch dieses Erfolgsmodell gerät zunehmend *unter* *Druck.*",
+          "pauseAfter": 0.35
+        }
+      ]
+    },
+    {
+      "id": "stagnation",
+      "title": "Die wirtschaftliche Stagnation",
+      "minDuration": 8,
+      "sentences": [
+        {
+          "text": "[2025|Zweitausendfünfundzwanzig] wuchs Deutschlands Wirtschaft um magere [0,2 %|null Komma zwei Prozent|r]."
+        },
+        {
+          "text": "Die [USA|U S A] schafften [2,1 %|zwei Komma eins|g], der Euroraum [1,4 %|eins Komma vier|w]."
+        },
+        {
+          "text": "Investitionen in Maschinen gingen sogar *zurück.*"
+        }
+      ]
+    },
+    {
+      "id": "industrie",
+      "title": "Die deutsche Industrie",
+      "minDuration": 8,
+      "sentences": [
+        {
+          "text": "Besonders betroffen: die ^Industrie.^"
+        },
+        {
+          "text": "Strom kostet hier *fast* *doppelt* so viel wie in den [USA.|U S A.]"
+        },
+        {
+          "text": "Die Autobranche strich binnen eines Jahres über [40.000|vierzigtausend|r] *Stellen.*"
+        },
+        {
+          "text": "Und es gab so viele *Firmenpleiten* wie seit über zehn Jahren nicht.",
+          "pauseAfter": 0.15
+        }
+      ]
+    },
+    {
+      "id": "kaufkraft",
+      "title": "Die Bevölkerung verliert Kaufkraft",
+      "minDuration": 8,
+      "sentences": [
+        {
+          "text": "Im Alltag kosten Lebensmittel rund *ein* *Drittel* *mehr* als [2020.|zweitausendzwanzig.]"
+        },
+        {
+          "text": "Hundert Euro von damals sind heute nur noch [82 €|zweiundachtzig|r] wert."
+        },
+        {
+          "text": "Zwar steigen die [Reallöhne|Real Löhne|g] wieder, doch fast [50 %|fünfzig Prozent|r] der Arbeitskosten gehen an Steuern und Abgaben."
+        }
+      ]
+    },
+    {
+      "id": "buerokratie",
+      "title": "Bürokratie und Digitalisierung",
+      "minDuration": 8,
+      "sentences": [
+        {
+          "text": "Dazu kommt die ^Bürokratie.^"
+        },
+        {
+          "text": "Allein Berichtspflichten kosten Unternehmen rund [64 Mrd. €|vierundsechzig Milliarden Euro|r] im Jahr."
+        },
+        {
+          "text": "Bei digitalen Behördendiensten liegt Deutschland *unter* dem [EU-Schnitt,|E U Schnitt,] weit hinter +Estland.+"
+        }
+      ]
+    },
+    {
+      "id": "demografie",
+      "title": "Der demografische Wandel",
+      "minDuration": 8,
+      "sentences": [
+        {
+          "text": "Gleichzeitig ^altert^ die Gesellschaft."
+        },
+        {
+          "text": "Auf hundert Erwerbsfähige kommen heute [33|dreiunddreißig|y] Menschen im Rentenalter, bis [2070|zweitausendsiebzig] könnten es bis zu [61|einundsechzig|r] sein."
+        },
+        {
+          "text": "Das belastet Renten und Arbeitsmarkt."
+        },
+        {
+          "text": "Qualifizierte +Zuwanderung+ wird zur Schlüsselfrage."
+        }
+      ]
+    },
+    {
+      "id": "infrastruktur",
+      "title": "Infrastruktur und Bildung",
+      "minDuration": 8,
+      "sentences": [
+        {
+          "text": "Auch die ^Infrastruktur^ zeigt Risse."
+        },
+        {
+          "text": "Über [4.000|viertausend|r] Autobahnbrücken gelten als *sanierungsbedürftig.*"
+        },
+        {
+          "text": "Nur [60 %|sechzig Prozent|r] der Fernzüge sind pünktlich."
+        },
+        {
+          "text": "Und den Kommunen fehlen über [230 Mrd. €|zweihundertdreißig Milliarden Euro|r] an Investitionen, vor allem für Schulen."
+        }
+      ]
+    },
+    {
+      "id": "ursachen",
+      "title": "Warum ist es so weit gekommen?",
+      "minDuration": 8,
+      "sentences": [
+        {
+          "text": "Die Ursachen liegen nicht in einer ^einzigen^ ^Regierung^ oder Entscheidung."
+        },
+        {
+          "text": "Es ist das ^Zusammenspiel^ vieler Entwicklungen, aufgebaut über *Jahrzehnte.*",
+          "pauseAfter": 0.3
+        }
+      ]
+    },
+    {
+      "id": "potenzial",
+      "title": "Ist Deutschland noch zu retten?",
+      "minDuration": 8,
+      "sentences": [
+        {
+          "text": "Doch Deutschland ist +nicht+ +am+ +Ende.+",
+          "pauseAfter": 0.15
+        },
+        {
+          "text": "In der Forschung gehört es zur +Spitze+ Europas, mehr als die Hälfte des Stroms ist +erneuerbar,+ und der ^Mittelstand^ bleibt stark."
+        },
+        {
+          "text": "Die entscheidende Frage: Gelingen die nötigen Reformen ^rechtzeitig?^",
+          "pauseAfter": 0.3
+        }
+      ]
+    },
+    {
+      "id": "ende",
+      "title": "Das Ende",
+      "minDuration": 8,
+      "tail": 2.8,
+      "sentences": [
+        {
+          "text": "Die Frage ist nicht nur, was Deutschland *verloren* hat.",
+          "pauseAfter": 0.2
+        },
+        {
+          "text": "Sondern auch, was es aus seiner ^Zukunft^ macht.",
+          "pauseAfter": 0.7
+        },
+        {
+          "text": "Wie siehst du Deutschlands ^Zukunft?^"
+        }
+      ]
+    }
+  ]
+}

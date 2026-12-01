@@ -1,0 +1,4002 @@
+{
+ "fps": 60,
+ "scenes": [
+  {
+   "id": "hook",
+   "title": "Der Hook",
+   "voiceStart": 0.45,
+   "voiceEnd": 7.338,
+   "start": 0.0,
+   "end": 7.488,
+   "startFrame": 0,
+   "endFrame": 449,
+   "durationInFrames": 449
+  },
+  {
+   "id": "stagnation",
+   "title": "Die wirtschaftliche Stagnation",
+   "voiceStart": 7.738,
+   "voiceEnd": 19.255,
+   "start": 7.488,
+   "end": 19.405,
+   "startFrame": 449,
+   "endFrame": 1164,
+   "durationInFrames": 715
+  },
+  {
+   "id": "industrie",
+   "title": "Die deutsche Industrie",
+   "voiceStart": 19.655,
+   "voiceEnd": 32.374,
+   "start": 19.405,
+   "end": 32.524,
+   "startFrame": 1164,
+   "endFrame": 1951,
+   "durationInFrames": 787
+  },
+  {
+   "id": "kaufkraft",
+   "title": "Die Bevölkerung verliert Kaufkraft",
+   "voiceStart": 32.774,
+   "voiceEnd": 45.961,
+   "start": 32.524,
+   "end": 46.111,
+   "startFrame": 1951,
+   "endFrame": 2767,
+   "durationInFrames": 816
+  },
+  {
+   "id": "buerokratie",
+   "title": "Bürokratie und Digitalisierung",
+   "voiceStart": 46.361,
+   "voiceEnd": 57.374,
+   "start": 46.111,
+   "end": 57.524,
+   "startFrame": 2767,
+   "endFrame": 3451,
+   "durationInFrames": 684
+  },
+  {
+   "id": "demografie",
+   "title": "Der demografische Wandel",
+   "voiceStart": 57.774,
+   "voiceEnd": 72.078,
+   "start": 57.524,
+   "end": 72.228,
+   "startFrame": 3451,
+   "endFrame": 4334,
+   "durationInFrames": 883
+  },
+  {
+   "id": "infrastruktur",
+   "title": "Infrastruktur und Bildung",
+   "voiceStart": 72.478,
+   "voiceEnd": 86.706,
+   "start": 72.228,
+   "end": 86.856,
+   "startFrame": 4334,
+   "endFrame": 5211,
+   "durationInFrames": 877
+  },
+  {
+   "id": "ursachen",
+   "title": "Warum ist es so weit gekommen?",
+   "voiceStart": 87.106,
+   "voiceEnd": 95.005,
+   "start": 86.856,
+   "end": 95.155,
+   "startFrame": 5211,
+   "endFrame": 5709,
+   "durationInFrames": 498
+  },
+  {
+   "id": "potenzial",
+   "title": "Ist Deutschland noch zu retten?",
+   "voiceStart": 95.405,
+   "voiceEnd": 107.984,
+   "start": 95.155,
+   "end": 108.134,
+   "startFrame": 5709,
+   "endFrame": 6488,
+   "durationInFrames": 779
+  },
+  {
+   "id": "ende",
+   "title": "Das Ende",
+   "voiceStart": 108.384,
+   "voiceEnd": 116.96,
+   "start": 108.134,
+   "end": 119.76,
+   "startFrame": 6488,
+   "endFrame": 7186,
+   "durationInFrames": 698
+  }
+ ],
+ "sentences": [
+  {
+   "scene": "hook",
+   "text": "Deutschland galt jahrzehntelang als wirtschaftlicher Motor Europas.",
+   "start": 0.45,
+   "end": 3.742
+  },
+  {
+   "scene": "hook",
+   "text": "Doch dieses Erfolgsmodell gerät zunehmend unter Druck.",
+   "start": 3.982,
+   "end": 6.748
+  },
+  {
+   "scene": "stagnation",
+   "text": "Zweitausendfünfundzwanzig wuchs Deutschlands Wirtschaft um magere null Komma zwei Prozent.",
+   "start": 7.738,
+   "end": 12.443
+  },
+  {
+   "scene": "stagnation",
+   "text": "Die U S A schafften zwei Komma eins, der Euroraum eins Komma vier.",
+   "start": 12.683,
+   "end": 16.146
+  },
+  {
+   "scene": "stagnation",
+   "text": "Investitionen in Maschinen gingen sogar zurück.",
+   "start": 16.386,
+   "end": 19.015
+  },
+  {
+   "scene": "industrie",
+   "text": "Besonders betroffen: die Industrie.",
+   "start": 19.655,
+   "end": 21.466
+  },
+  {
+   "scene": "industrie",
+   "text": "Strom kostet hier fast doppelt so viel wie in den U S A.",
+   "start": 21.706,
+   "end": 24.608
+  },
+  {
+   "scene": "industrie",
+   "text": "Die Autobranche strich binnen eines Jahres über vierzigtausend Stellen.",
+   "start": 24.848,
+   "end": 28.417
+  },
+  {
+   "scene": "industrie",
+   "text": "Und es gab so viele Firmenpleiten wie seit über zehn Jahren nicht.",
+   "start": 28.657,
+   "end": 31.984
+  },
+  {
+   "scene": "kaufkraft",
+   "text": "Im Alltag kosten Lebensmittel rund ein Drittel mehr als zweitausendzwanzig.",
+   "start": 32.774,
+   "end": 36.658
+  },
+  {
+   "scene": "kaufkraft",
+   "text": "Hundert Euro von damals sind heute nur noch zweiundachtzig wert.",
+   "start": 36.898,
+   "end": 40.056
+  },
+  {
+   "scene": "kaufkraft",
+   "text": "Zwar steigen die Real Löhne wieder, doch fast fünfzig Prozent der Arbeitskosten gehen an Steuern und Abgaben.",
+   "start": 40.296,
+   "end": 45.721
+  },
+  {
+   "scene": "buerokratie",
+   "text": "Dazu kommt die Bürokratie.",
+   "start": 46.361,
+   "end": 47.98
+  },
+  {
+   "scene": "buerokratie",
+   "text": "Allein Berichtspflichten kosten Unternehmen rund vierundsechzig Milliarden Euro im Jahr.",
+   "start": 48.22,
+   "end": 52.397
+  },
+  {
+   "scene": "buerokratie",
+   "text": "Bei digitalen Behördendiensten liegt Deutschland unter dem E U Schnitt, weit hinter Estland.",
+   "start": 52.637,
+   "end": 57.134
+  },
+  {
+   "scene": "demografie",
+   "text": "Gleichzeitig altert die Gesellschaft.",
+   "start": 57.774,
+   "end": 59.685
+  },
+  {
+   "scene": "demografie",
+   "text": "Auf hundert Erwerbsfähige kommen heute dreiunddreißig Menschen im Rentenalter, bis zweitausendsiebzig könnten es bis zu einundsechzig sein.",
+   "start": 59.925,
+   "end": 66.498
+  },
+  {
+   "scene": "demografie",
+   "text": "Das belastet Renten und Arbeitsmarkt.",
+   "start": 66.738,
+   "end": 68.953
+  },
+  {
+   "scene": "demografie",
+   "text": "Qualifizierte Zuwanderung wird zur Schlüsselfrage.",
+   "start": 69.193,
+   "end": 71.838
+  },
+  {
+   "scene": "infrastruktur",
+   "text": "Auch die Infrastruktur zeigt Risse.",
+   "start": 72.478,
+   "end": 74.434
+  },
+  {
+   "scene": "infrastruktur",
+   "text": "Über viertausend Autobahnbrücken gelten als sanierungsbedürftig.",
+   "start": 74.674,
+   "end": 78.138
+  },
+  {
+   "scene": "infrastruktur",
+   "text": "Nur sechzig Prozent der Fernzüge sind pünktlich.",
+   "start": 78.378,
+   "end": 81.011
+  },
+  {
+   "scene": "infrastruktur",
+   "text": "Und den Kommunen fehlen über zweihundertdreißig Milliarden Euro an Investitionen, vor allem für Schulen.",
+   "start": 81.251,
+   "end": 86.466
+  },
+  {
+   "scene": "ursachen",
+   "text": "Die Ursachen liegen nicht in einer einzigen Regierung oder Entscheidung.",
+   "start": 87.106,
+   "end": 90.586
+  },
+  {
+   "scene": "ursachen",
+   "text": "Es ist das Zusammenspiel vieler Entwicklungen, aufgebaut über Jahrzehnte.",
+   "start": 90.826,
+   "end": 94.465
+  },
+  {
+   "scene": "potenzial",
+   "text": "Doch Deutschland ist nicht am Ende.",
+   "start": 95.405,
+   "end": 97.173
+  },
+  {
+   "scene": "potenzial",
+   "text": "In der Forschung gehört es zur Spitze Europas, mehr als die Hälfte des Stroms ist erneuerbar, und der Mittelstand bleibt stark.",
+   "start": 97.563,
+   "end": 103.809
+  },
+  {
+   "scene": "potenzial",
+   "text": "Die entscheidende Frage: Gelingen die nötigen Reformen rechtzeitig?",
+   "start": 104.049,
+   "end": 107.444
+  },
+  {
+   "scene": "ende",
+   "text": "Die Frage ist nicht nur, was Deutschland verloren hat.",
+   "start": 108.384,
+   "end": 111.031
+  },
+  {
+   "scene": "ende",
+   "text": "Sondern auch, was es aus seiner Zukunft macht.",
+   "start": 111.471,
+   "end": 114.095
+  },
+  {
+   "scene": "ende",
+   "text": "Wie siehst du Deutschlands Zukunft?",
+   "start": 115.035,
+   "end": 116.72
+  }
+ ],
+ "words": [
+  {
+   "display": "Deutschland",
+   "color": null,
+   "isNumber": false,
+   "start": 0.45,
+   "end": 0.921,
+   "scene": "hook",
+   "sentence": 0,
+   "sentenceStart": true,
+   "sentenceEnd": false
+  },
+  {
+   "display": "galt",
+   "color": null,
+   "isNumber": false,
+   "start": 1.002,
+   "end": 1.177,
+   "scene": "hook",
+   "sentence": 0,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "jahrzehntelang",
+   "color": null,
+   "isNumber": false,
+   "start": 1.211,
+   "end": 1.943,
+   "scene": "hook",
+   "sentence": 0,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "als",
+   "color": null,
+   "isNumber": false,
+   "start": 1.989,
+   "end": 2.129,
+   "scene": "hook",
+   "sentence": 0,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "wirtschaftlicher",
+   "color": "y",
+   "isNumber": false,
+   "start": 2.152,
+   "end": 2.825,
+   "scene": "hook",
+   "sentence": 0,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Motor",
+   "color": "y",
+   "isNumber": false,
+   "start": 2.86,
+   "end": 3.139,
+   "scene": "hook",
+   "sentence": 0,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Europas.",
+   "color": null,
+   "isNumber": false,
+   "start": 3.173,
+   "end": 3.615,
+   "scene": "hook",
+   "sentence": 0,
+   "sentenceStart": false,
+   "sentenceEnd": true
+  },
+  {
+   "display": "Doch",
+   "color": null,
+   "isNumber": false,
+   "start": 3.982,
+   "end": 4.154,
+   "scene": "hook",
+   "sentence": 1,
+   "sentenceStart": true,
+   "sentenceEnd": false
+  },
+  {
+   "display": "dieses",
+   "color": null,
+   "isNumber": false,
+   "start": 4.212,
+   "end": 4.49,
+   "scene": "hook",
+   "sentence": 1,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Erfolgsmodell",
+   "color": null,
+   "isNumber": false,
+   "start": 4.513,
+   "end": 5.268,
+   "scene": "hook",
+   "sentence": 1,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "gerät",
+   "color": null,
+   "isNumber": false,
+   "start": 5.303,
+   "end": 5.558,
+   "scene": "hook",
+   "sentence": 1,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "zunehmend",
+   "color": null,
+   "isNumber": false,
+   "start": 5.593,
+   "end": 6.092,
+   "scene": "hook",
+   "sentence": 1,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "unter",
+   "color": "r",
+   "isNumber": false,
+   "start": 6.139,
+   "end": 6.371,
+   "scene": "hook",
+   "sentence": 1,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Druck.",
+   "color": "r",
+   "isNumber": false,
+   "start": 6.429,
+   "end": 6.696,
+   "scene": "hook",
+   "sentence": 1,
+   "sentenceStart": false,
+   "sentenceEnd": true
+  },
+  {
+   "display": "2025",
+   "color": "w",
+   "isNumber": true,
+   "start": 7.738,
+   "end": 9.178,
+   "scene": "stagnation",
+   "sentence": 2,
+   "sentenceStart": true,
+   "sentenceEnd": false
+  },
+  {
+   "display": "wuchs",
+   "color": null,
+   "isNumber": false,
+   "start": 9.237,
+   "end": 9.492,
+   "scene": "stagnation",
+   "sentence": 2,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Deutschlands",
+   "color": null,
+   "isNumber": false,
+   "start": 9.515,
+   "end": 10.049,
+   "scene": "stagnation",
+   "sentence": 2,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Wirtschaft",
+   "color": null,
+   "isNumber": false,
+   "start": 10.119,
+   "end": 10.583,
+   "scene": "stagnation",
+   "sentence": 2,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "um",
+   "color": null,
+   "isNumber": false,
+   "start": 10.641,
+   "end": 10.734,
+   "scene": "stagnation",
+   "sentence": 2,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "magere",
+   "color": null,
+   "isNumber": false,
+   "start": 10.792,
+   "end": 11.164,
+   "scene": "stagnation",
+   "sentence": 2,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "0,2 %.",
+   "color": "r",
+   "isNumber": true,
+   "start": 11.222,
+   "end": 12.383,
+   "scene": "stagnation",
+   "sentence": 2,
+   "sentenceStart": false,
+   "sentenceEnd": true
+  },
+  {
+   "display": "Die",
+   "color": null,
+   "isNumber": false,
+   "start": 12.683,
+   "end": 12.806,
+   "scene": "stagnation",
+   "sentence": 3,
+   "sentenceStart": true,
+   "sentenceEnd": false
+  },
+  {
+   "display": "USA",
+   "color": "w",
+   "isNumber": true,
+   "start": 12.899,
+   "end": 13.305,
+   "scene": "stagnation",
+   "sentence": 3,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "schafften",
+   "color": null,
+   "isNumber": false,
+   "start": 13.352,
+   "end": 13.688,
+   "scene": "stagnation",
+   "sentence": 3,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "2,1 %,",
+   "color": "g",
+   "isNumber": true,
+   "start": 13.711,
+   "end": 14.71,
+   "scene": "stagnation",
+   "sentence": 3,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "der",
+   "color": null,
+   "isNumber": false,
+   "start": 14.768,
+   "end": 14.872,
+   "scene": "stagnation",
+   "sentence": 3,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Euroraum",
+   "color": null,
+   "isNumber": false,
+   "start": 14.896,
+   "end": 15.348,
+   "scene": "stagnation",
+   "sentence": 3,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "1,4 %.",
+   "color": "w",
+   "isNumber": true,
+   "start": 15.395,
+   "end": 16.092,
+   "scene": "stagnation",
+   "sentence": 3,
+   "sentenceStart": false,
+   "sentenceEnd": true
+  },
+  {
+   "display": "Investitionen",
+   "color": null,
+   "isNumber": false,
+   "start": 16.386,
+   "end": 17.26,
+   "scene": "stagnation",
+   "sentence": 4,
+   "sentenceStart": true,
+   "sentenceEnd": false
+  },
+  {
+   "display": "in",
+   "color": null,
+   "isNumber": false,
+   "start": 17.283,
+   "end": 17.388,
+   "scene": "stagnation",
+   "sentence": 4,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Maschinen",
+   "color": null,
+   "isNumber": false,
+   "start": 17.446,
+   "end": 18.038,
+   "scene": "stagnation",
+   "sentence": 4,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "gingen",
+   "color": null,
+   "isNumber": false,
+   "start": 18.096,
+   "end": 18.282,
+   "scene": "stagnation",
+   "sentence": 4,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "sogar",
+   "color": null,
+   "isNumber": false,
+   "start": 18.305,
+   "end": 18.561,
+   "scene": "stagnation",
+   "sentence": 4,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "zurück.",
+   "color": "r",
+   "isNumber": false,
+   "start": 18.595,
+   "end": 18.967,
+   "scene": "stagnation",
+   "sentence": 4,
+   "sentenceStart": false,
+   "sentenceEnd": true
+  },
+  {
+   "display": "Besonders",
+   "color": null,
+   "isNumber": false,
+   "start": 19.655,
+   "end": 20.114,
+   "scene": "industrie",
+   "sentence": 5,
+   "sentenceStart": true,
+   "sentenceEnd": false
+  },
+  {
+   "display": "betroffen:",
+   "color": null,
+   "isNumber": false,
+   "start": 20.149,
+   "end": 20.73,
+   "scene": "industrie",
+   "sentence": 5,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "die",
+   "color": null,
+   "isNumber": false,
+   "start": 20.846,
+   "end": 20.915,
+   "scene": "industrie",
+   "sentence": 5,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Industrie.",
+   "color": "y",
+   "isNumber": false,
+   "start": 20.939,
+   "end": 21.426,
+   "scene": "industrie",
+   "sentence": 5,
+   "sentenceStart": false,
+   "sentenceEnd": true
+  },
+  {
+   "display": "Strom",
+   "color": null,
+   "isNumber": false,
+   "start": 21.706,
+   "end": 22.032,
+   "scene": "industrie",
+   "sentence": 6,
+   "sentenceStart": true,
+   "sentenceEnd": false
+  },
+  {
+   "display": "kostet",
+   "color": null,
+   "isNumber": false,
+   "start": 22.078,
+   "end": 22.427,
+   "scene": "industrie",
+   "sentence": 6,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "hier",
+   "color": null,
+   "isNumber": false,
+   "start": 22.473,
+   "end": 22.705,
+   "scene": "industrie",
+   "sentence": 6,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "fast",
+   "color": "r",
+   "isNumber": false,
+   "start": 22.74,
+   "end": 22.926,
+   "scene": "industrie",
+   "sentence": 6,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "doppelt",
+   "color": "r",
+   "isNumber": false,
+   "start": 22.972,
+   "end": 23.228,
+   "scene": "industrie",
+   "sentence": 6,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "so",
+   "color": null,
+   "isNumber": false,
+   "start": 23.274,
+   "end": 23.367,
+   "scene": "industrie",
+   "sentence": 6,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "viel",
+   "color": null,
+   "isNumber": false,
+   "start": 23.414,
+   "end": 23.646,
+   "scene": "industrie",
+   "sentence": 6,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "wie",
+   "color": null,
+   "isNumber": false,
+   "start": 23.692,
+   "end": 23.808,
+   "scene": "industrie",
+   "sentence": 6,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "in",
+   "color": null,
+   "isNumber": false,
+   "start": 23.831,
+   "end": 23.901,
+   "scene": "industrie",
+   "sentence": 6,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "den",
+   "color": null,
+   "isNumber": false,
+   "start": 23.924,
+   "end": 24.029,
+   "scene": "industrie",
+   "sentence": 6,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "USA.",
+   "color": "w",
+   "isNumber": true,
+   "start": 24.087,
+   "end": 24.54,
+   "scene": "industrie",
+   "sentence": 6,
+   "sentenceStart": false,
+   "sentenceEnd": true
+  },
+  {
+   "display": "Die",
+   "color": null,
+   "isNumber": false,
+   "start": 24.848,
+   "end": 24.971,
+   "scene": "industrie",
+   "sentence": 7,
+   "sentenceStart": true,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Autobranche",
+   "color": null,
+   "isNumber": false,
+   "start": 25.029,
+   "end": 25.702,
+   "scene": "industrie",
+   "sentence": 7,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "strich",
+   "color": null,
+   "isNumber": false,
+   "start": 25.737,
+   "end": 26.016,
+   "scene": "industrie",
+   "sentence": 7,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "binnen",
+   "color": null,
+   "isNumber": false,
+   "start": 26.085,
+   "end": 26.271,
+   "scene": "industrie",
+   "sentence": 7,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "eines",
+   "color": null,
+   "isNumber": false,
+   "start": 26.352,
+   "end": 26.55,
+   "scene": "industrie",
+   "sentence": 7,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Jahres",
+   "color": null,
+   "isNumber": false,
+   "start": 26.608,
+   "end": 26.945,
+   "scene": "industrie",
+   "sentence": 7,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "über",
+   "color": null,
+   "isNumber": false,
+   "start": 26.979,
+   "end": 27.154,
+   "scene": "industrie",
+   "sentence": 7,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "40.000",
+   "color": "r",
+   "isNumber": true,
+   "start": 27.212,
+   "end": 27.978,
+   "scene": "industrie",
+   "sentence": 7,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Stellen.",
+   "color": "r",
+   "isNumber": false,
+   "start": 28.024,
+   "end": 28.361,
+   "scene": "industrie",
+   "sentence": 7,
+   "sentenceStart": false,
+   "sentenceEnd": true
+  },
+  {
+   "display": "Und",
+   "color": null,
+   "isNumber": false,
+   "start": 28.657,
+   "end": 28.807,
+   "scene": "industrie",
+   "sentence": 8,
+   "sentenceStart": true,
+   "sentenceEnd": false
+  },
+  {
+   "display": "es",
+   "color": null,
+   "isNumber": false,
+   "start": 28.83,
+   "end": 28.946,
+   "scene": "industrie",
+   "sentence": 8,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "gab",
+   "color": null,
+   "isNumber": false,
+   "start": 29.016,
+   "end": 29.225,
+   "scene": "industrie",
+   "sentence": 8,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "so",
+   "color": null,
+   "isNumber": false,
+   "start": 29.26,
+   "end": 29.422,
+   "scene": "industrie",
+   "sentence": 8,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "viele",
+   "color": null,
+   "isNumber": false,
+   "start": 29.515,
+   "end": 29.701,
+   "scene": "industrie",
+   "sentence": 8,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Firmenpleiten",
+   "color": "r",
+   "isNumber": false,
+   "start": 29.77,
+   "end": 30.397,
+   "scene": "industrie",
+   "sentence": 8,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "wie",
+   "color": null,
+   "isNumber": false,
+   "start": 30.421,
+   "end": 30.548,
+   "scene": "industrie",
+   "sentence": 8,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "seit",
+   "color": null,
+   "isNumber": false,
+   "start": 30.595,
+   "end": 30.746,
+   "scene": "industrie",
+   "sentence": 8,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "über",
+   "color": null,
+   "isNumber": false,
+   "start": 30.781,
+   "end": 30.955,
+   "scene": "industrie",
+   "sentence": 8,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "zehn",
+   "color": null,
+   "isNumber": false,
+   "start": 30.99,
+   "end": 31.257,
+   "scene": "industrie",
+   "sentence": 8,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Jahren",
+   "color": null,
+   "isNumber": false,
+   "start": 31.303,
+   "end": 31.64,
+   "scene": "industrie",
+   "sentence": 8,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "nicht.",
+   "color": null,
+   "isNumber": false,
+   "start": 31.675,
+   "end": 31.918,
+   "scene": "industrie",
+   "sentence": 8,
+   "sentenceStart": false,
+   "sentenceEnd": true
+  },
+  {
+   "display": "Im",
+   "color": null,
+   "isNumber": false,
+   "start": 32.78,
+   "end": 32.92,
+   "scene": "kaufkraft",
+   "sentence": 9,
+   "sentenceStart": true,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Alltag",
+   "color": null,
+   "isNumber": false,
+   "start": 32.978,
+   "end": 33.442,
+   "scene": "kaufkraft",
+   "sentence": 9,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "kosten",
+   "color": null,
+   "isNumber": false,
+   "start": 33.465,
+   "end": 33.814,
+   "scene": "kaufkraft",
+   "sentence": 9,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Lebensmittel",
+   "color": null,
+   "isNumber": false,
+   "start": 33.837,
+   "end": 34.406,
+   "scene": "kaufkraft",
+   "sentence": 9,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "rund",
+   "color": null,
+   "isNumber": false,
+   "start": 34.487,
+   "end": 34.638,
+   "scene": "kaufkraft",
+   "sentence": 9,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "ein",
+   "color": "r",
+   "isNumber": false,
+   "start": 34.673,
+   "end": 34.789,
+   "scene": "kaufkraft",
+   "sentence": 9,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Drittel",
+   "color": "r",
+   "isNumber": false,
+   "start": 34.812,
+   "end": 35.149,
+   "scene": "kaufkraft",
+   "sentence": 9,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "mehr",
+   "color": "r",
+   "isNumber": false,
+   "start": 35.184,
+   "end": 35.369,
+   "scene": "kaufkraft",
+   "sentence": 9,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "als",
+   "color": null,
+   "isNumber": false,
+   "start": 35.393,
+   "end": 35.555,
+   "scene": "kaufkraft",
+   "sentence": 9,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "2020.",
+   "color": "w",
+   "isNumber": true,
+   "start": 35.625,
+   "end": 36.6,
+   "scene": "kaufkraft",
+   "sentence": 9,
+   "sentenceStart": false,
+   "sentenceEnd": true
+  },
+  {
+   "display": "Hundert",
+   "color": null,
+   "isNumber": false,
+   "start": 36.898,
+   "end": 37.174,
+   "scene": "kaufkraft",
+   "sentence": 10,
+   "sentenceStart": true,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Euro",
+   "color": null,
+   "isNumber": false,
+   "start": 37.232,
+   "end": 37.545,
+   "scene": "kaufkraft",
+   "sentence": 10,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "von",
+   "color": null,
+   "isNumber": false,
+   "start": 37.58,
+   "end": 37.696,
+   "scene": "kaufkraft",
+   "sentence": 10,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "damals",
+   "color": null,
+   "isNumber": false,
+   "start": 37.742,
+   "end": 38.137,
+   "scene": "kaufkraft",
+   "sentence": 10,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "sind",
+   "color": null,
+   "isNumber": false,
+   "start": 38.16,
+   "end": 38.277,
+   "scene": "kaufkraft",
+   "sentence": 10,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "heute",
+   "color": null,
+   "isNumber": false,
+   "start": 38.323,
+   "end": 38.625,
+   "scene": "kaufkraft",
+   "sentence": 10,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "nur",
+   "color": null,
+   "isNumber": false,
+   "start": 38.648,
+   "end": 38.741,
+   "scene": "kaufkraft",
+   "sentence": 10,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "noch",
+   "color": null,
+   "isNumber": false,
+   "start": 38.764,
+   "end": 38.857,
+   "scene": "kaufkraft",
+   "sentence": 10,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "82 €",
+   "color": "r",
+   "isNumber": true,
+   "start": 38.915,
+   "end": 39.693,
+   "scene": "kaufkraft",
+   "sentence": 10,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "wert.",
+   "color": null,
+   "isNumber": false,
+   "start": 39.751,
+   "end": 39.995,
+   "scene": "kaufkraft",
+   "sentence": 10,
+   "sentenceStart": false,
+   "sentenceEnd": true
+  },
+  {
+   "display": "Zwar",
+   "color": null,
+   "isNumber": false,
+   "start": 40.296,
+   "end": 40.547,
+   "scene": "kaufkraft",
+   "sentence": 11,
+   "sentenceStart": true,
+   "sentenceEnd": false
+  },
+  {
+   "display": "steigen",
+   "color": null,
+   "isNumber": false,
+   "start": 40.593,
+   "end": 40.883,
+   "scene": "kaufkraft",
+   "sentence": 11,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "die",
+   "color": null,
+   "isNumber": false,
+   "start": 40.906,
+   "end": 41.011,
+   "scene": "kaufkraft",
+   "sentence": 11,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Reallöhne",
+   "color": "g",
+   "isNumber": true,
+   "start": 41.034,
+   "end": 41.545,
+   "scene": "kaufkraft",
+   "sentence": 11,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "wieder,",
+   "color": null,
+   "isNumber": false,
+   "start": 41.568,
+   "end": 42.091,
+   "scene": "kaufkraft",
+   "sentence": 11,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "doch",
+   "color": null,
+   "isNumber": false,
+   "start": 42.149,
+   "end": 42.3,
+   "scene": "kaufkraft",
+   "sentence": 11,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "fast",
+   "color": null,
+   "isNumber": false,
+   "start": 42.346,
+   "end": 42.532,
+   "scene": "kaufkraft",
+   "sentence": 11,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "50 %",
+   "color": "r",
+   "isNumber": true,
+   "start": 42.59,
+   "end": 43.379,
+   "scene": "kaufkraft",
+   "sentence": 11,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "der",
+   "color": null,
+   "isNumber": false,
+   "start": 43.403,
+   "end": 43.507,
+   "scene": "kaufkraft",
+   "sentence": 11,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Arbeitskosten",
+   "color": null,
+   "isNumber": false,
+   "start": 43.542,
+   "end": 44.227,
+   "scene": "kaufkraft",
+   "sentence": 11,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "gehen",
+   "color": null,
+   "isNumber": false,
+   "start": 44.273,
+   "end": 44.459,
+   "scene": "kaufkraft",
+   "sentence": 11,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "an",
+   "color": null,
+   "isNumber": false,
+   "start": 44.482,
+   "end": 44.564,
+   "scene": "kaufkraft",
+   "sentence": 11,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Steuern",
+   "color": null,
+   "isNumber": false,
+   "start": 44.633,
+   "end": 44.958,
+   "scene": "kaufkraft",
+   "sentence": 11,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "und",
+   "color": null,
+   "isNumber": false,
+   "start": 44.993,
+   "end": 45.109,
+   "scene": "kaufkraft",
+   "sentence": 11,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Abgaben.",
+   "color": null,
+   "isNumber": false,
+   "start": 45.167,
+   "end": 45.678,
+   "scene": "kaufkraft",
+   "sentence": 11,
+   "sentenceStart": false,
+   "sentenceEnd": true
+  },
+  {
+   "display": "Dazu",
+   "color": null,
+   "isNumber": false,
+   "start": 46.361,
+   "end": 46.8,
+   "scene": "buerokratie",
+   "sentence": 12,
+   "sentenceStart": true,
+   "sentenceEnd": false
+  },
+  {
+   "display": "kommt",
+   "color": null,
+   "isNumber": false,
+   "start": 46.858,
+   "end": 47.067,
+   "scene": "buerokratie",
+   "sentence": 12,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "die",
+   "color": null,
+   "isNumber": false,
+   "start": 47.09,
+   "end": 47.171,
+   "scene": "buerokratie",
+   "sentence": 12,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Bürokratie.",
+   "color": "y",
+   "isNumber": false,
+   "start": 47.195,
+   "end": 47.915,
+   "scene": "buerokratie",
+   "sentence": 12,
+   "sentenceStart": false,
+   "sentenceEnd": true
+  },
+  {
+   "display": "Allein",
+   "color": null,
+   "isNumber": false,
+   "start": 48.22,
+   "end": 48.526,
+   "scene": "buerokratie",
+   "sentence": 13,
+   "sentenceStart": true,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Berichtspflichten",
+   "color": null,
+   "isNumber": false,
+   "start": 48.561,
+   "end": 49.42,
+   "scene": "buerokratie",
+   "sentence": 13,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "kosten",
+   "color": null,
+   "isNumber": false,
+   "start": 49.455,
+   "end": 49.814,
+   "scene": "buerokratie",
+   "sentence": 13,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Unternehmen",
+   "color": null,
+   "isNumber": false,
+   "start": 49.838,
+   "end": 50.29,
+   "scene": "buerokratie",
+   "sentence": 13,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "rund",
+   "color": null,
+   "isNumber": false,
+   "start": 50.337,
+   "end": 50.476,
+   "scene": "buerokratie",
+   "sentence": 13,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "64 Mrd. €",
+   "color": "r",
+   "isNumber": true,
+   "start": 50.546,
+   "end": 51.974,
+   "scene": "buerokratie",
+   "sentence": 13,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "im",
+   "color": null,
+   "isNumber": false,
+   "start": 52.02,
+   "end": 52.125,
+   "scene": "buerokratie",
+   "sentence": 13,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Jahr.",
+   "color": null,
+   "isNumber": false,
+   "start": 52.16,
+   "end": 52.334,
+   "scene": "buerokratie",
+   "sentence": 13,
+   "sentenceStart": false,
+   "sentenceEnd": true
+  },
+  {
+   "display": "Bei",
+   "color": null,
+   "isNumber": false,
+   "start": 52.637,
+   "end": 52.789,
+   "scene": "buerokratie",
+   "sentence": 14,
+   "sentenceStart": true,
+   "sentenceEnd": false
+  },
+  {
+   "display": "digitalen",
+   "color": null,
+   "isNumber": false,
+   "start": 52.847,
+   "end": 53.428,
+   "scene": "buerokratie",
+   "sentence": 14,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Behördendiensten",
+   "color": null,
+   "isNumber": false,
+   "start": 53.463,
+   "end": 54.183,
+   "scene": "buerokratie",
+   "sentence": 14,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "liegt",
+   "color": null,
+   "isNumber": false,
+   "start": 54.206,
+   "end": 54.357,
+   "scene": "buerokratie",
+   "sentence": 14,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Deutschland",
+   "color": null,
+   "isNumber": false,
+   "start": 54.38,
+   "end": 54.844,
+   "scene": "buerokratie",
+   "sentence": 14,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "unter",
+   "color": "r",
+   "isNumber": false,
+   "start": 54.937,
+   "end": 55.111,
+   "scene": "buerokratie",
+   "sentence": 14,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "dem",
+   "color": null,
+   "isNumber": false,
+   "start": 55.158,
+   "end": 55.274,
+   "scene": "buerokratie",
+   "sentence": 14,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "EU-Schnitt,",
+   "color": "w",
+   "isNumber": true,
+   "start": 55.309,
+   "end": 55.982,
+   "scene": "buerokratie",
+   "sentence": 14,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "weit",
+   "color": null,
+   "isNumber": false,
+   "start": 56.087,
+   "end": 56.272,
+   "scene": "buerokratie",
+   "sentence": 14,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "hinter",
+   "color": null,
+   "isNumber": false,
+   "start": 56.307,
+   "end": 56.528,
+   "scene": "buerokratie",
+   "sentence": 14,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Estland.",
+   "color": "g",
+   "isNumber": false,
+   "start": 56.551,
+   "end": 57.073,
+   "scene": "buerokratie",
+   "sentence": 14,
+   "sentenceStart": false,
+   "sentenceEnd": true
+  },
+  {
+   "display": "Gleichzeitig",
+   "color": null,
+   "isNumber": false,
+   "start": 57.774,
+   "end": 58.501,
+   "scene": "demografie",
+   "sentence": 15,
+   "sentenceStart": true,
+   "sentenceEnd": false
+  },
+  {
+   "display": "altert",
+   "color": "y",
+   "isNumber": false,
+   "start": 58.571,
+   "end": 58.896,
+   "scene": "demografie",
+   "sentence": 15,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "die",
+   "color": null,
+   "isNumber": false,
+   "start": 58.919,
+   "end": 59.0,
+   "scene": "demografie",
+   "sentence": 15,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Gesellschaft.",
+   "color": null,
+   "isNumber": false,
+   "start": 59.035,
+   "end": 59.627,
+   "scene": "demografie",
+   "sentence": 15,
+   "sentenceStart": false,
+   "sentenceEnd": true
+  },
+  {
+   "display": "Auf",
+   "color": null,
+   "isNumber": false,
+   "start": 59.925,
+   "end": 60.072,
+   "scene": "demografie",
+   "sentence": 16,
+   "sentenceStart": true,
+   "sentenceEnd": false
+  },
+  {
+   "display": "hundert",
+   "color": null,
+   "isNumber": false,
+   "start": 60.119,
+   "end": 60.351,
+   "scene": "demografie",
+   "sentence": 16,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Erwerbsfähige",
+   "color": null,
+   "isNumber": false,
+   "start": 60.397,
+   "end": 61.071,
+   "scene": "demografie",
+   "sentence": 16,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "kommen",
+   "color": null,
+   "isNumber": false,
+   "start": 61.105,
+   "end": 61.314,
+   "scene": "demografie",
+   "sentence": 16,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "heute",
+   "color": null,
+   "isNumber": false,
+   "start": 61.361,
+   "end": 61.558,
+   "scene": "demografie",
+   "sentence": 16,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "33",
+   "color": "y",
+   "isNumber": true,
+   "start": 61.593,
+   "end": 62.324,
+   "scene": "demografie",
+   "sentence": 16,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Menschen",
+   "color": null,
+   "isNumber": false,
+   "start": 62.359,
+   "end": 62.696,
+   "scene": "demografie",
+   "sentence": 16,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "im",
+   "color": null,
+   "isNumber": false,
+   "start": 62.719,
+   "end": 62.789,
+   "scene": "demografie",
+   "sentence": 16,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Rentenalter,",
+   "color": null,
+   "isNumber": false,
+   "start": 62.835,
+   "end": 63.567,
+   "scene": "demografie",
+   "sentence": 16,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "bis",
+   "color": null,
+   "isNumber": false,
+   "start": 63.694,
+   "end": 63.776,
+   "scene": "demografie",
+   "sentence": 16,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "2070",
+   "color": "w",
+   "isNumber": true,
+   "start": 63.845,
+   "end": 64.786,
+   "scene": "demografie",
+   "sentence": 16,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "könnten",
+   "color": null,
+   "isNumber": false,
+   "start": 64.821,
+   "end": 65.076,
+   "scene": "demografie",
+   "sentence": 16,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "es",
+   "color": null,
+   "isNumber": false,
+   "start": 65.111,
+   "end": 65.215,
+   "scene": "demografie",
+   "sentence": 16,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "bis",
+   "color": null,
+   "isNumber": false,
+   "start": 65.262,
+   "end": 65.331,
+   "scene": "demografie",
+   "sentence": 16,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "zu",
+   "color": null,
+   "isNumber": false,
+   "start": 65.366,
+   "end": 65.471,
+   "scene": "demografie",
+   "sentence": 16,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "61",
+   "color": "r",
+   "isNumber": true,
+   "start": 65.494,
+   "end": 66.121,
+   "scene": "demografie",
+   "sentence": 16,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "sein.",
+   "color": null,
+   "isNumber": false,
+   "start": 66.167,
+   "end": 66.423,
+   "scene": "demografie",
+   "sentence": 16,
+   "sentenceStart": false,
+   "sentenceEnd": true
+  },
+  {
+   "display": "Das",
+   "color": null,
+   "isNumber": false,
+   "start": 66.738,
+   "end": 66.922,
+   "scene": "demografie",
+   "sentence": 17,
+   "sentenceStart": true,
+   "sentenceEnd": false
+  },
+  {
+   "display": "belastet",
+   "color": null,
+   "isNumber": false,
+   "start": 67.003,
+   "end": 67.491,
+   "scene": "demografie",
+   "sentence": 17,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Renten",
+   "color": null,
+   "isNumber": false,
+   "start": 67.537,
+   "end": 67.979,
+   "scene": "demografie",
+   "sentence": 17,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "und",
+   "color": null,
+   "isNumber": false,
+   "start": 68.025,
+   "end": 68.153,
+   "scene": "demografie",
+   "sentence": 17,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Arbeitsmarkt.",
+   "color": null,
+   "isNumber": false,
+   "start": 68.199,
+   "end": 68.896,
+   "scene": "demografie",
+   "sentence": 17,
+   "sentenceStart": false,
+   "sentenceEnd": true
+  },
+  {
+   "display": "Qualifizierte",
+   "color": null,
+   "isNumber": false,
+   "start": 69.193,
+   "end": 69.97,
+   "scene": "demografie",
+   "sentence": 18,
+   "sentenceStart": true,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Zuwanderung",
+   "color": "g",
+   "isNumber": false,
+   "start": 69.993,
+   "end": 70.643,
+   "scene": "demografie",
+   "sentence": 18,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "wird",
+   "color": null,
+   "isNumber": false,
+   "start": 70.713,
+   "end": 70.887,
+   "scene": "demografie",
+   "sentence": 18,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "zur",
+   "color": null,
+   "isNumber": false,
+   "start": 70.91,
+   "end": 71.061,
+   "scene": "demografie",
+   "sentence": 18,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Schlüsselfrage.",
+   "color": null,
+   "isNumber": false,
+   "start": 71.084,
+   "end": 71.816,
+   "scene": "demografie",
+   "sentence": 18,
+   "sentenceStart": false,
+   "sentenceEnd": true
+  },
+  {
+   "display": "Auch",
+   "color": null,
+   "isNumber": false,
+   "start": 72.478,
+   "end": 72.696,
+   "scene": "infrastruktur",
+   "sentence": 19,
+   "sentenceStart": true,
+   "sentenceEnd": false
+  },
+  {
+   "display": "die",
+   "color": null,
+   "isNumber": false,
+   "start": 72.754,
+   "end": 72.847,
+   "scene": "infrastruktur",
+   "sentence": 19,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Infrastruktur",
+   "color": "y",
+   "isNumber": false,
+   "start": 72.894,
+   "end": 73.683,
+   "scene": "infrastruktur",
+   "sentence": 19,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "zeigt",
+   "color": null,
+   "isNumber": false,
+   "start": 73.718,
+   "end": 74.043,
+   "scene": "infrastruktur",
+   "sentence": 19,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Risse.",
+   "color": null,
+   "isNumber": false,
+   "start": 74.101,
+   "end": 74.38,
+   "scene": "infrastruktur",
+   "sentence": 19,
+   "sentenceStart": false,
+   "sentenceEnd": true
+  },
+  {
+   "display": "Über",
+   "color": null,
+   "isNumber": false,
+   "start": 74.68,
+   "end": 74.958,
+   "scene": "infrastruktur",
+   "sentence": 20,
+   "sentenceStart": true,
+   "sentenceEnd": false
+  },
+  {
+   "display": "4.000",
+   "color": "r",
+   "isNumber": true,
+   "start": 74.993,
+   "end": 75.597,
+   "scene": "infrastruktur",
+   "sentence": 20,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Autobahnbrücken",
+   "color": null,
+   "isNumber": false,
+   "start": 75.655,
+   "end": 76.468,
+   "scene": "infrastruktur",
+   "sentence": 20,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "gelten",
+   "color": null,
+   "isNumber": false,
+   "start": 76.514,
+   "end": 76.816,
+   "scene": "infrastruktur",
+   "sentence": 20,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "als",
+   "color": null,
+   "isNumber": false,
+   "start": 76.862,
+   "end": 77.002,
+   "scene": "infrastruktur",
+   "sentence": 20,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "sanierungsbedürftig.",
+   "color": "r",
+   "isNumber": false,
+   "start": 77.036,
+   "end": 78.07,
+   "scene": "infrastruktur",
+   "sentence": 20,
+   "sentenceStart": false,
+   "sentenceEnd": true
+  },
+  {
+   "display": "Nur",
+   "color": null,
+   "isNumber": false,
+   "start": 78.378,
+   "end": 78.625,
+   "scene": "infrastruktur",
+   "sentence": 21,
+   "sentenceStart": true,
+   "sentenceEnd": false
+  },
+  {
+   "display": "60 %",
+   "color": "r",
+   "isNumber": true,
+   "start": 78.66,
+   "end": 79.438,
+   "scene": "infrastruktur",
+   "sentence": 21,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "der",
+   "color": null,
+   "isNumber": false,
+   "start": 79.484,
+   "end": 79.577,
+   "scene": "infrastruktur",
+   "sentence": 21,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Fernzüge",
+   "color": null,
+   "isNumber": false,
+   "start": 79.624,
+   "end": 80.216,
+   "scene": "infrastruktur",
+   "sentence": 21,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "sind",
+   "color": null,
+   "isNumber": false,
+   "start": 80.239,
+   "end": 80.436,
+   "scene": "infrastruktur",
+   "sentence": 21,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "pünktlich.",
+   "color": null,
+   "isNumber": false,
+   "start": 80.483,
+   "end": 80.935,
+   "scene": "infrastruktur",
+   "sentence": 21,
+   "sentenceStart": false,
+   "sentenceEnd": true
+  },
+  {
+   "display": "Und",
+   "color": null,
+   "isNumber": false,
+   "start": 81.251,
+   "end": 81.352,
+   "scene": "infrastruktur",
+   "sentence": 22,
+   "sentenceStart": true,
+   "sentenceEnd": false
+  },
+  {
+   "display": "den",
+   "color": null,
+   "isNumber": false,
+   "start": 81.398,
+   "end": 81.526,
+   "scene": "infrastruktur",
+   "sentence": 22,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Kommunen",
+   "color": null,
+   "isNumber": false,
+   "start": 81.572,
+   "end": 82.06,
+   "scene": "infrastruktur",
+   "sentence": 22,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "fehlen",
+   "color": null,
+   "isNumber": false,
+   "start": 82.13,
+   "end": 82.408,
+   "scene": "infrastruktur",
+   "sentence": 22,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "über",
+   "color": null,
+   "isNumber": false,
+   "start": 82.431,
+   "end": 82.571,
+   "scene": "infrastruktur",
+   "sentence": 22,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "230 Mrd. €",
+   "color": "r",
+   "isNumber": true,
+   "start": 82.594,
+   "end": 84.44,
+   "scene": "infrastruktur",
+   "sentence": 22,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "an",
+   "color": null,
+   "isNumber": false,
+   "start": 84.463,
+   "end": 84.579,
+   "scene": "infrastruktur",
+   "sentence": 22,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Investitionen,",
+   "color": null,
+   "isNumber": false,
+   "start": 84.614,
+   "end": 85.45,
+   "scene": "infrastruktur",
+   "sentence": 22,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "vor",
+   "color": null,
+   "isNumber": false,
+   "start": 85.531,
+   "end": 85.647,
+   "scene": "infrastruktur",
+   "sentence": 22,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "allem",
+   "color": null,
+   "isNumber": false,
+   "start": 85.705,
+   "end": 85.868,
+   "scene": "infrastruktur",
+   "sentence": 22,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "für",
+   "color": null,
+   "isNumber": false,
+   "start": 85.891,
+   "end": 86.031,
+   "scene": "infrastruktur",
+   "sentence": 22,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Schulen.",
+   "color": null,
+   "isNumber": false,
+   "start": 86.1,
+   "end": 86.414,
+   "scene": "infrastruktur",
+   "sentence": 22,
+   "sentenceStart": false,
+   "sentenceEnd": true
+  },
+  {
+   "display": "Die",
+   "color": null,
+   "isNumber": false,
+   "start": 87.106,
+   "end": 87.243,
+   "scene": "ursachen",
+   "sentence": 23,
+   "sentenceStart": true,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Ursachen",
+   "color": null,
+   "isNumber": false,
+   "start": 87.336,
+   "end": 87.882,
+   "scene": "ursachen",
+   "sentence": 23,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "liegen",
+   "color": null,
+   "isNumber": false,
+   "start": 87.905,
+   "end": 88.102,
+   "scene": "ursachen",
+   "sentence": 23,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "nicht",
+   "color": null,
+   "isNumber": false,
+   "start": 88.126,
+   "end": 88.288,
+   "scene": "ursachen",
+   "sentence": 23,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "in",
+   "color": null,
+   "isNumber": false,
+   "start": 88.323,
+   "end": 88.404,
+   "scene": "ursachen",
+   "sentence": 23,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "einer",
+   "color": null,
+   "isNumber": false,
+   "start": 88.427,
+   "end": 88.636,
+   "scene": "ursachen",
+   "sentence": 23,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "einzigen",
+   "color": "y",
+   "isNumber": false,
+   "start": 88.66,
+   "end": 89.043,
+   "scene": "ursachen",
+   "sentence": 23,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Regierung",
+   "color": "y",
+   "isNumber": false,
+   "start": 89.078,
+   "end": 89.635,
+   "scene": "ursachen",
+   "sentence": 23,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "oder",
+   "color": null,
+   "isNumber": false,
+   "start": 89.705,
+   "end": 89.96,
+   "scene": "ursachen",
+   "sentence": 23,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Entscheidung.",
+   "color": null,
+   "isNumber": false,
+   "start": 89.983,
+   "end": 90.506,
+   "scene": "ursachen",
+   "sentence": 23,
+   "sentenceStart": false,
+   "sentenceEnd": true
+  },
+  {
+   "display": "Es",
+   "color": null,
+   "isNumber": false,
+   "start": 90.826,
+   "end": 90.972,
+   "scene": "ursachen",
+   "sentence": 24,
+   "sentenceStart": true,
+   "sentenceEnd": false
+  },
+  {
+   "display": "ist",
+   "color": null,
+   "isNumber": false,
+   "start": 90.995,
+   "end": 91.111,
+   "scene": "ursachen",
+   "sentence": 24,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "das",
+   "color": null,
+   "isNumber": false,
+   "start": 91.181,
+   "end": 91.309,
+   "scene": "ursachen",
+   "sentence": 24,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Zusammenspiel",
+   "color": "y",
+   "isNumber": false,
+   "start": 91.332,
+   "end": 92.052,
+   "scene": "ursachen",
+   "sentence": 24,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "vieler",
+   "color": null,
+   "isNumber": false,
+   "start": 92.098,
+   "end": 92.354,
+   "scene": "ursachen",
+   "sentence": 24,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Entwicklungen,",
+   "color": null,
+   "isNumber": false,
+   "start": 92.377,
+   "end": 93.108,
+   "scene": "ursachen",
+   "sentence": 24,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "aufgebaut",
+   "color": null,
+   "isNumber": false,
+   "start": 93.201,
+   "end": 93.689,
+   "scene": "ursachen",
+   "sentence": 24,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "über",
+   "color": null,
+   "isNumber": false,
+   "start": 93.735,
+   "end": 93.898,
+   "scene": "ursachen",
+   "sentence": 24,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Jahrzehnte.",
+   "color": "r",
+   "isNumber": false,
+   "start": 93.921,
+   "end": 94.409,
+   "scene": "ursachen",
+   "sentence": 24,
+   "sentenceStart": false,
+   "sentenceEnd": true
+  },
+  {
+   "display": "Doch",
+   "color": null,
+   "isNumber": false,
+   "start": 95.405,
+   "end": 95.578,
+   "scene": "potenzial",
+   "sentence": 25,
+   "sentenceStart": true,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Deutschland",
+   "color": null,
+   "isNumber": false,
+   "start": 95.648,
+   "end": 96.112,
+   "scene": "potenzial",
+   "sentence": 25,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "ist",
+   "color": null,
+   "isNumber": false,
+   "start": 96.193,
+   "end": 96.379,
+   "scene": "potenzial",
+   "sentence": 25,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "nicht",
+   "color": "g",
+   "isNumber": false,
+   "start": 96.414,
+   "end": 96.576,
+   "scene": "potenzial",
+   "sentence": 25,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "am",
+   "color": "g",
+   "isNumber": false,
+   "start": 96.634,
+   "end": 96.716,
+   "scene": "potenzial",
+   "sentence": 25,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Ende.",
+   "color": "g",
+   "isNumber": false,
+   "start": 96.751,
+   "end": 97.134,
+   "scene": "potenzial",
+   "sentence": 25,
+   "sentenceStart": false,
+   "sentenceEnd": true
+  },
+  {
+   "display": "In",
+   "color": null,
+   "isNumber": false,
+   "start": 97.563,
+   "end": 97.656,
+   "scene": "potenzial",
+   "sentence": 26,
+   "sentenceStart": true,
+   "sentenceEnd": false
+  },
+  {
+   "display": "der",
+   "color": null,
+   "isNumber": false,
+   "start": 97.691,
+   "end": 97.842,
+   "scene": "potenzial",
+   "sentence": 26,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Forschung",
+   "color": null,
+   "isNumber": false,
+   "start": 97.923,
+   "end": 98.353,
+   "scene": "potenzial",
+   "sentence": 26,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "gehört",
+   "color": null,
+   "isNumber": false,
+   "start": 98.388,
+   "end": 98.631,
+   "scene": "potenzial",
+   "sentence": 26,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "es",
+   "color": null,
+   "isNumber": false,
+   "start": 98.655,
+   "end": 98.759,
+   "scene": "potenzial",
+   "sentence": 26,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "zur",
+   "color": null,
+   "isNumber": false,
+   "start": 98.782,
+   "end": 98.899,
+   "scene": "potenzial",
+   "sentence": 26,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Spitze",
+   "color": "g",
+   "isNumber": false,
+   "start": 98.922,
+   "end": 99.224,
+   "scene": "potenzial",
+   "sentence": 26,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Europas,",
+   "color": null,
+   "isNumber": false,
+   "start": 99.247,
+   "end": 99.967,
+   "scene": "potenzial",
+   "sentence": 26,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "mehr",
+   "color": null,
+   "isNumber": false,
+   "start": 100.083,
+   "end": 100.268,
+   "scene": "potenzial",
+   "sentence": 26,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "als",
+   "color": null,
+   "isNumber": false,
+   "start": 100.303,
+   "end": 100.419,
+   "scene": "potenzial",
+   "sentence": 26,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "die",
+   "color": null,
+   "isNumber": false,
+   "start": 100.454,
+   "end": 100.547,
+   "scene": "potenzial",
+   "sentence": 26,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Hälfte",
+   "color": null,
+   "isNumber": false,
+   "start": 100.594,
+   "end": 100.872,
+   "scene": "potenzial",
+   "sentence": 26,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "des",
+   "color": null,
+   "isNumber": false,
+   "start": 100.907,
+   "end": 101.012,
+   "scene": "potenzial",
+   "sentence": 26,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Stroms",
+   "color": null,
+   "isNumber": false,
+   "start": 101.035,
+   "end": 101.441,
+   "scene": "potenzial",
+   "sentence": 26,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "ist",
+   "color": null,
+   "isNumber": false,
+   "start": 101.488,
+   "end": 101.615,
+   "scene": "potenzial",
+   "sentence": 26,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "erneuerbar,",
+   "color": "g",
+   "isNumber": false,
+   "start": 101.65,
+   "end": 102.289,
+   "scene": "potenzial",
+   "sentence": 26,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "und",
+   "color": null,
+   "isNumber": false,
+   "start": 102.381,
+   "end": 102.486,
+   "scene": "potenzial",
+   "sentence": 26,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "der",
+   "color": null,
+   "isNumber": false,
+   "start": 102.509,
+   "end": 102.602,
+   "scene": "potenzial",
+   "sentence": 26,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Mittelstand",
+   "color": "y",
+   "isNumber": false,
+   "start": 102.637,
+   "end": 103.066,
+   "scene": "potenzial",
+   "sentence": 26,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "bleibt",
+   "color": null,
+   "isNumber": false,
+   "start": 103.194,
+   "end": 103.392,
+   "scene": "potenzial",
+   "sentence": 26,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "stark.",
+   "color": null,
+   "isNumber": false,
+   "start": 103.473,
+   "end": 103.751,
+   "scene": "potenzial",
+   "sentence": 26,
+   "sentenceStart": false,
+   "sentenceEnd": true
+  },
+  {
+   "display": "Die",
+   "color": null,
+   "isNumber": false,
+   "start": 104.049,
+   "end": 104.16,
+   "scene": "potenzial",
+   "sentence": 27,
+   "sentenceStart": true,
+   "sentenceEnd": false
+  },
+  {
+   "display": "entscheidende",
+   "color": null,
+   "isNumber": false,
+   "start": 104.206,
+   "end": 104.729,
+   "scene": "potenzial",
+   "sentence": 27,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Frage:",
+   "color": null,
+   "isNumber": false,
+   "start": 104.752,
+   "end": 105.274,
+   "scene": "potenzial",
+   "sentence": 27,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Gelingen",
+   "color": null,
+   "isNumber": false,
+   "start": 105.46,
+   "end": 105.774,
+   "scene": "potenzial",
+   "sentence": 27,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "die",
+   "color": null,
+   "isNumber": false,
+   "start": 105.797,
+   "end": 105.878,
+   "scene": "potenzial",
+   "sentence": 27,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "nötigen",
+   "color": null,
+   "isNumber": false,
+   "start": 105.913,
+   "end": 106.273,
+   "scene": "potenzial",
+   "sentence": 27,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Reformen",
+   "color": null,
+   "isNumber": false,
+   "start": 106.319,
+   "end": 106.784,
+   "scene": "potenzial",
+   "sentence": 27,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "rechtzeitig?",
+   "color": "y",
+   "isNumber": false,
+   "start": 106.819,
+   "end": 107.399,
+   "scene": "potenzial",
+   "sentence": 27,
+   "sentenceStart": false,
+   "sentenceEnd": true
+  },
+  {
+   "display": "Die",
+   "color": null,
+   "isNumber": false,
+   "start": 108.384,
+   "end": 108.509,
+   "scene": "ende",
+   "sentence": 28,
+   "sentenceStart": true,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Frage",
+   "color": null,
+   "isNumber": false,
+   "start": 108.567,
+   "end": 108.915,
+   "scene": "ende",
+   "sentence": 28,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "ist",
+   "color": null,
+   "isNumber": false,
+   "start": 108.95,
+   "end": 109.02,
+   "scene": "ende",
+   "sentence": 28,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "nicht",
+   "color": null,
+   "isNumber": false,
+   "start": 109.101,
+   "end": 109.31,
+   "scene": "ende",
+   "sentence": 28,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "nur,",
+   "color": null,
+   "isNumber": false,
+   "start": 109.345,
+   "end": 109.728,
+   "scene": "ende",
+   "sentence": 28,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "was",
+   "color": null,
+   "isNumber": false,
+   "start": 109.751,
+   "end": 109.879,
+   "scene": "ende",
+   "sentence": 28,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Deutschland",
+   "color": null,
+   "isNumber": false,
+   "start": 109.937,
+   "end": 110.309,
+   "scene": "ende",
+   "sentence": 28,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "verloren",
+   "color": "r",
+   "isNumber": false,
+   "start": 110.355,
+   "end": 110.761,
+   "scene": "ende",
+   "sentence": 28,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "hat.",
+   "color": null,
+   "isNumber": false,
+   "start": 110.808,
+   "end": 110.97,
+   "scene": "ende",
+   "sentence": 28,
+   "sentenceStart": false,
+   "sentenceEnd": true
+  },
+  {
+   "display": "Sondern",
+   "color": null,
+   "isNumber": false,
+   "start": 111.471,
+   "end": 111.869,
+   "scene": "ende",
+   "sentence": 29,
+   "sentenceStart": true,
+   "sentenceEnd": false
+  },
+  {
+   "display": "auch,",
+   "color": null,
+   "isNumber": false,
+   "start": 111.927,
+   "end": 112.368,
+   "scene": "ende",
+   "sentence": 29,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "was",
+   "color": null,
+   "isNumber": false,
+   "start": 112.414,
+   "end": 112.565,
+   "scene": "ende",
+   "sentence": 29,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "es",
+   "color": null,
+   "isNumber": false,
+   "start": 112.6,
+   "end": 112.763,
+   "scene": "ende",
+   "sentence": 29,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "aus",
+   "color": null,
+   "isNumber": false,
+   "start": 112.786,
+   "end": 112.902,
+   "scene": "ende",
+   "sentence": 29,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "seiner",
+   "color": null,
+   "isNumber": false,
+   "start": 112.937,
+   "end": 113.169,
+   "scene": "ende",
+   "sentence": 29,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Zukunft",
+   "color": "y",
+   "isNumber": false,
+   "start": 113.204,
+   "end": 113.691,
+   "scene": "ende",
+   "sentence": 29,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "macht.",
+   "color": null,
+   "isNumber": false,
+   "start": 113.726,
+   "end": 114.04,
+   "scene": "ende",
+   "sentence": 29,
+   "sentenceStart": false,
+   "sentenceEnd": true
+  },
+  {
+   "display": "Wie",
+   "color": null,
+   "isNumber": false,
+   "start": 115.035,
+   "end": 115.191,
+   "scene": "ende",
+   "sentence": 30,
+   "sentenceStart": true,
+   "sentenceEnd": false
+  },
+  {
+   "display": "siehst",
+   "color": null,
+   "isNumber": false,
+   "start": 115.272,
+   "end": 115.481,
+   "scene": "ende",
+   "sentence": 30,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "du",
+   "color": null,
+   "isNumber": false,
+   "start": 115.504,
+   "end": 115.597,
+   "scene": "ende",
+   "sentence": 30,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Deutschlands",
+   "color": null,
+   "isNumber": false,
+   "start": 115.632,
+   "end": 116.05,
+   "scene": "ende",
+   "sentence": 30,
+   "sentenceStart": false,
+   "sentenceEnd": false
+  },
+  {
+   "display": "Zukunft?",
+   "color": "y",
+   "isNumber": false,
+   "start": 116.084,
+   "end": 116.653,
+   "scene": "ende",
+   "sentence": 30,
+   "sentenceStart": false,
+   "sentenceEnd": true
+  }
+ ],
+ "chunks": [
+  {
+   "words": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "start": 0.45,
+   "end": 2.129,
+   "scene": "hook"
+  },
+  {
+   "words": [
+    4,
+    5,
+    6
+   ],
+   "start": 2.152,
+   "end": 3.615,
+   "scene": "hook"
+  },
+  {
+   "words": [
+    7,
+    8,
+    9,
+    10
+   ],
+   "start": 3.982,
+   "end": 5.558,
+   "scene": "hook"
+  },
+  {
+   "words": [
+    11,
+    12,
+    13
+   ],
+   "start": 5.593,
+   "end": 6.696,
+   "scene": "hook"
+  },
+  {
+   "words": [
+    14,
+    15,
+    16,
+    17
+   ],
+   "start": 7.738,
+   "end": 10.583,
+   "scene": "stagnation"
+  },
+  {
+   "words": [
+    18,
+    19,
+    20
+   ],
+   "start": 10.641,
+   "end": 12.383,
+   "scene": "stagnation"
+  },
+  {
+   "words": [
+    21,
+    22,
+    23,
+    24
+   ],
+   "start": 12.683,
+   "end": 14.71,
+   "scene": "stagnation"
+  },
+  {
+   "words": [
+    25,
+    26,
+    27
+   ],
+   "start": 14.768,
+   "end": 16.092,
+   "scene": "stagnation"
+  },
+  {
+   "words": [
+    28,
+    29,
+    30
+   ],
+   "start": 16.386,
+   "end": 18.038,
+   "scene": "stagnation"
+  },
+  {
+   "words": [
+    31,
+    32,
+    33
+   ],
+   "start": 18.096,
+   "end": 18.967,
+   "scene": "stagnation"
+  },
+  {
+   "words": [
+    34,
+    35
+   ],
+   "start": 19.655,
+   "end": 20.73,
+   "scene": "industrie"
+  },
+  {
+   "words": [
+    36,
+    37
+   ],
+   "start": 20.846,
+   "end": 21.426,
+   "scene": "industrie"
+  },
+  {
+   "words": [
+    38,
+    39,
+    40,
+    41
+   ],
+   "start": 21.706,
+   "end": 22.926,
+   "scene": "industrie"
+  },
+  {
+   "words": [
+    42,
+    43,
+    44,
+    45
+   ],
+   "start": 22.972,
+   "end": 23.808,
+   "scene": "industrie"
+  },
+  {
+   "words": [
+    46,
+    47,
+    48
+   ],
+   "start": 23.831,
+   "end": 24.54,
+   "scene": "industrie"
+  },
+  {
+   "words": [
+    49,
+    50,
+    51,
+    52,
+    53
+   ],
+   "start": 24.848,
+   "end": 26.55,
+   "scene": "industrie"
+  },
+  {
+   "words": [
+    54,
+    55,
+    56,
+    57
+   ],
+   "start": 26.608,
+   "end": 28.361,
+   "scene": "industrie"
+  },
+  {
+   "words": [
+    58,
+    59,
+    60,
+    61
+   ],
+   "start": 28.657,
+   "end": 29.422,
+   "scene": "industrie"
+  },
+  {
+   "words": [
+    62,
+    63,
+    64,
+    65
+   ],
+   "start": 29.515,
+   "end": 30.746,
+   "scene": "industrie"
+  },
+  {
+   "words": [
+    66,
+    67,
+    68,
+    69
+   ],
+   "start": 30.781,
+   "end": 31.918,
+   "scene": "industrie"
+  },
+  {
+   "words": [
+    70,
+    71,
+    72,
+    73,
+    74
+   ],
+   "start": 32.78,
+   "end": 34.638,
+   "scene": "kaufkraft"
+  },
+  {
+   "words": [
+    75,
+    76,
+    77,
+    78,
+    79
+   ],
+   "start": 34.673,
+   "end": 36.6,
+   "scene": "kaufkraft"
+  },
+  {
+   "words": [
+    80,
+    81,
+    82,
+    83,
+    84
+   ],
+   "start": 36.898,
+   "end": 38.277,
+   "scene": "kaufkraft"
+  },
+  {
+   "words": [
+    85,
+    86,
+    87,
+    88,
+    89
+   ],
+   "start": 38.323,
+   "end": 39.995,
+   "scene": "kaufkraft"
+  },
+  {
+   "words": [
+    90,
+    91,
+    92,
+    93,
+    94
+   ],
+   "start": 40.296,
+   "end": 42.091,
+   "scene": "kaufkraft"
+  },
+  {
+   "words": [
+    95,
+    96,
+    97,
+    98,
+    99
+   ],
+   "start": 42.149,
+   "end": 44.227,
+   "scene": "kaufkraft"
+  },
+  {
+   "words": [
+    100,
+    101,
+    102,
+    103,
+    104
+   ],
+   "start": 44.273,
+   "end": 45.678,
+   "scene": "kaufkraft"
+  },
+  {
+   "words": [
+    105,
+    106,
+    107,
+    108
+   ],
+   "start": 46.361,
+   "end": 47.915,
+   "scene": "buerokratie"
+  },
+  {
+   "words": [
+    109,
+    110,
+    111
+   ],
+   "start": 48.22,
+   "end": 49.814,
+   "scene": "buerokratie"
+  },
+  {
+   "words": [
+    112,
+    113,
+    114
+   ],
+   "start": 49.838,
+   "end": 51.974,
+   "scene": "buerokratie"
+  },
+  {
+   "words": [
+    115,
+    116
+   ],
+   "start": 52.02,
+   "end": 52.334,
+   "scene": "buerokratie"
+  },
+  {
+   "words": [
+    117,
+    118,
+    119,
+    120
+   ],
+   "start": 52.637,
+   "end": 54.357,
+   "scene": "buerokratie"
+  },
+  {
+   "words": [
+    121,
+    122,
+    123,
+    124
+   ],
+   "start": 54.38,
+   "end": 55.982,
+   "scene": "buerokratie"
+  },
+  {
+   "words": [
+    125,
+    126,
+    127
+   ],
+   "start": 56.087,
+   "end": 57.073,
+   "scene": "buerokratie"
+  },
+  {
+   "words": [
+    128,
+    129
+   ],
+   "start": 57.774,
+   "end": 58.896,
+   "scene": "demografie"
+  },
+  {
+   "words": [
+    130,
+    131
+   ],
+   "start": 58.919,
+   "end": 59.627,
+   "scene": "demografie"
+  },
+  {
+   "words": [
+    132,
+    133,
+    134
+   ],
+   "start": 59.925,
+   "end": 61.071,
+   "scene": "demografie"
+  },
+  {
+   "words": [
+    135,
+    136,
+    137
+   ],
+   "start": 61.105,
+   "end": 62.324,
+   "scene": "demografie"
+  },
+  {
+   "words": [
+    138,
+    139,
+    140
+   ],
+   "start": 62.359,
+   "end": 63.567,
+   "scene": "demografie"
+  },
+  {
+   "words": [
+    141,
+    142,
+    143,
+    144
+   ],
+   "start": 63.694,
+   "end": 65.215,
+   "scene": "demografie"
+  },
+  {
+   "words": [
+    145,
+    146,
+    147,
+    148
+   ],
+   "start": 65.262,
+   "end": 66.423,
+   "scene": "demografie"
+  },
+  {
+   "words": [
+    149,
+    150,
+    151
+   ],
+   "start": 66.738,
+   "end": 67.979,
+   "scene": "demografie"
+  },
+  {
+   "words": [
+    152,
+    153
+   ],
+   "start": 68.025,
+   "end": 68.896,
+   "scene": "demografie"
+  },
+  {
+   "words": [
+    154,
+    155,
+    156
+   ],
+   "start": 69.193,
+   "end": 70.887,
+   "scene": "demografie"
+  },
+  {
+   "words": [
+    157,
+    158
+   ],
+   "start": 70.91,
+   "end": 71.816,
+   "scene": "demografie"
+  },
+  {
+   "words": [
+    159,
+    160,
+    161,
+    162,
+    163
+   ],
+   "start": 72.478,
+   "end": 74.38,
+   "scene": "infrastruktur"
+  },
+  {
+   "words": [
+    164,
+    165,
+    166
+   ],
+   "start": 74.68,
+   "end": 76.468,
+   "scene": "infrastruktur"
+  },
+  {
+   "words": [
+    167,
+    168,
+    169
+   ],
+   "start": 76.514,
+   "end": 78.07,
+   "scene": "infrastruktur"
+  },
+  {
+   "words": [
+    170,
+    171,
+    172
+   ],
+   "start": 78.378,
+   "end": 79.577,
+   "scene": "infrastruktur"
+  },
+  {
+   "words": [
+    173,
+    174,
+    175
+   ],
+   "start": 79.624,
+   "end": 80.935,
+   "scene": "infrastruktur"
+  },
+  {
+   "words": [
+    176,
+    177,
+    178,
+    179
+   ],
+   "start": 81.251,
+   "end": 82.408,
+   "scene": "infrastruktur"
+  },
+  {
+   "words": [
+    180,
+    181,
+    182,
+    183
+   ],
+   "start": 82.431,
+   "end": 85.45,
+   "scene": "infrastruktur"
+  },
+  {
+   "words": [
+    184,
+    185,
+    186,
+    187
+   ],
+   "start": 85.531,
+   "end": 86.414,
+   "scene": "infrastruktur"
+  },
+  {
+   "words": [
+    188,
+    189,
+    190,
+    191
+   ],
+   "start": 87.106,
+   "end": 88.288,
+   "scene": "ursachen"
+  },
+  {
+   "words": [
+    192,
+    193,
+    194
+   ],
+   "start": 88.323,
+   "end": 89.043,
+   "scene": "ursachen"
+  },
+  {
+   "words": [
+    195,
+    196,
+    197
+   ],
+   "start": 89.078,
+   "end": 90.506,
+   "scene": "ursachen"
+  },
+  {
+   "words": [
+    198,
+    199,
+    200
+   ],
+   "start": 90.826,
+   "end": 91.309,
+   "scene": "ursachen"
+  },
+  {
+   "words": [
+    201,
+    202,
+    203
+   ],
+   "start": 91.332,
+   "end": 93.108,
+   "scene": "ursachen"
+  },
+  {
+   "words": [
+    204,
+    205,
+    206
+   ],
+   "start": 93.201,
+   "end": 94.409,
+   "scene": "ursachen"
+  },
+  {
+   "words": [
+    207,
+    208,
+    209
+   ],
+   "start": 95.405,
+   "end": 96.379,
+   "scene": "potenzial"
+  },
+  {
+   "words": [
+    210,
+    211,
+    212
+   ],
+   "start": 96.414,
+   "end": 97.134,
+   "scene": "potenzial"
+  },
+  {
+   "words": [
+    213,
+    214,
+    215,
+    216
+   ],
+   "start": 97.563,
+   "end": 98.631,
+   "scene": "potenzial"
+  },
+  {
+   "words": [
+    217,
+    218,
+    219,
+    220
+   ],
+   "start": 98.655,
+   "end": 99.967,
+   "scene": "potenzial"
+  },
+  {
+   "words": [
+    221,
+    222,
+    223,
+    224
+   ],
+   "start": 100.083,
+   "end": 100.872,
+   "scene": "potenzial"
+  },
+  {
+   "words": [
+    225,
+    226,
+    227,
+    228
+   ],
+   "start": 100.907,
+   "end": 102.289,
+   "scene": "potenzial"
+  },
+  {
+   "words": [
+    229,
+    230,
+    231,
+    232,
+    233
+   ],
+   "start": 102.381,
+   "end": 103.751,
+   "scene": "potenzial"
+  },
+  {
+   "words": [
+    234,
+    235,
+    236
+   ],
+   "start": 104.049,
+   "end": 105.274,
+   "scene": "potenzial"
+  },
+  {
+   "words": [
+    237,
+    238,
+    239
+   ],
+   "start": 105.46,
+   "end": 106.273,
+   "scene": "potenzial"
+  },
+  {
+   "words": [
+    240,
+    241
+   ],
+   "start": 106.319,
+   "end": 107.399,
+   "scene": "potenzial"
+  },
+  {
+   "words": [
+    242,
+    243,
+    244,
+    245,
+    246
+   ],
+   "start": 108.384,
+   "end": 109.728,
+   "scene": "ende"
+  },
+  {
+   "words": [
+    247,
+    248,
+    249,
+    250
+   ],
+   "start": 109.751,
+   "end": 110.97,
+   "scene": "ende"
+  },
+  {
+   "words": [
+    251,
+    252
+   ],
+   "start": 111.471,
+   "end": 112.368,
+   "scene": "ende"
+  },
+  {
+   "words": [
+    253,
+    254,
+    255
+   ],
+   "start": 112.414,
+   "end": 112.902,
+   "scene": "ende"
+  },
+  {
+   "words": [
+    256,
+    257,
+    258
+   ],
+   "start": 112.937,
+   "end": 114.04,
+   "scene": "ende"
+  },
+  {
+   "words": [
+    259,
+    260,
+    261,
+    262,
+    263
+   ],
+   "start": 115.035,
+   "end": 116.653,
+   "scene": "ende"
+  }
+ ],
+ "durationInSeconds": 119.76,
+ "durationInFrames": 7186
+}
