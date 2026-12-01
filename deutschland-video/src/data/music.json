@@ -1,0 +1,82 @@
+{
+ "bpm": 92,
+ "beat": 0.6521739130434783,
+ "events": [
+  {
+   "t": 0.0,
+   "kind": "impact",
+   "strength": 0.8
+  },
+  {
+   "t": 5.084,
+   "kind": "braam",
+   "strength": 1.0
+  },
+  {
+   "t": 14.467,
+   "kind": "braam",
+   "strength": 0.7
+  },
+  {
+   "t": 15.0,
+   "kind": "impact",
+   "strength": 0.7
+  },
+  {
+   "t": 28.696,
+   "kind": "impact",
+   "strength": 0.75
+  },
+  {
+   "t": 29.674,
+   "kind": "impact",
+   "strength": 0.85
+  },
+  {
+   "t": 30.652,
+   "kind": "impact",
+   "strength": 0.95
+  },
+  {
+   "t": 35.543,
+   "kind": "braam",
+   "strength": 0.8
+  },
+  {
+   "t": 37.174,
+   "kind": "braam",
+   "strength": 0.8
+  },
+  {
+   "t": 38.804,
+   "kind": "braam",
+   "strength": 0.8
+  },
+  {
+   "t": 42.091,
+   "kind": "braam",
+   "strength": 0.8
+  },
+  {
+   "t": 42.717,
+   "kind": "impact",
+   "strength": 0.9
+  },
+  {
+   "t": 51.78,
+   "kind": "climax",
+   "strength": 1.0
+  },
+  {
+   "t": 52.826,
+   "kind": "drop",
+   "strength": 0.5
+  },
+  {
+   "t": 63.587,
+   "kind": "final",
+   "strength": 1.0
+  }
+ ],
+ "final": 63.587
+}

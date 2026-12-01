@@ -5,100 +5,299 @@
     "unit": "%",
     "measure": "real, ggü. Vorjahr",
     "items": [
-      { "name": "USA", "value": 2.1, "source": "bea_gdp_2025" },
-      { "name": "Euroraum", "value": 1.4, "source": "eurostat_gdp_2025" },
-      { "name": "Deutschland", "value": 0.2, "source": "destatis_bip_2025", "highlight": true }
+      {
+        "name": "USA",
+        "value": 2.1,
+        "source": "bea_gdp_2025"
+      },
+      {
+        "name": "Euroraum",
+        "value": 1.4,
+        "source": "eurostat_gdp_2025"
+      },
+      {
+        "name": "Deutschland",
+        "value": 0.2,
+        "source": "destatis_bip_2025",
+        "highlight": true
+      }
     ]
   },
   "germanyRecentGrowth": {
     "label": "Deutschland: reales BIP ggü. Vorjahr",
     "unit": "%",
     "items": [
-      { "year": "2024", "value": 0.0, "note": "nach Revision Aug. 2026 (zuvor −0,5 %)", "source": "destatis_revision_2026" },
-      { "year": "2025", "value": 0.2, "source": "destatis_bip_2025" }
+      {
+        "year": "2024",
+        "value": 0.0,
+        "note": "nach Revision Aug. 2026 (zuvor −0,5 %)",
+        "source": "destatis_revision_2026"
+      },
+      {
+        "year": "2025",
+        "value": 0.2,
+        "source": "destatis_bip_2025"
+      }
     ]
   },
-  "equipmentInvestment2025": { "value": -2.3, "unit": "%", "measure": "real", "label": "Ausrüstungsinvestitionen 2025", "source": "destatis_bip_2025" },
+  "equipmentInvestment2025": {
+    "value": -2.3,
+    "unit": "%",
+    "measure": "real",
+    "label": "Ausrüstungsinvestitionen 2025",
+    "source": "destatis_bip_2025"
+  },
   "industry": {
-    "industrialProduction2025": { "value": -1.6, "unit": "%", "label": "Industrieproduktion 2025 ggü. 2024", "source": "destatis_produktion_2025" },
+    "industrialProduction2025": {
+      "value": -1.6,
+      "unit": "%",
+      "label": "Industrieproduktion 2025 ggü. 2024",
+      "source": "destatis_produktion_2025"
+    },
     "electricityPrice2024": {
       "label": "Industriestrompreis 2024 (Ø, ct/kWh)",
       "unit": "ct/kWh",
       "items": [
-        { "name": "Deutschland", "value": 14, "highlight": true },
-        { "name": "EU-27", "value": 12 },
-        { "name": "USA", "value": 8 },
-        { "name": "China", "value": 8 }
+        {
+          "name": "Deutschland",
+          "value": 14,
+          "highlight": true
+        },
+        {
+          "name": "EU-27",
+          "value": 12
+        },
+        {
+          "name": "USA",
+          "value": 8
+        },
+        {
+          "name": "China",
+          "value": 8
+        }
       ],
       "source": "vbw_energiepreise_2025"
     },
-    "autoJobsLost": { "value": 42300, "label": "Stellen in der Autoindustrie (H1 2026 ggü. Vorjahr)", "note": "niedrigster Stand seit 2005", "source": "destatis_auto_2026" },
-    "manufacturingJobsLost": { "value": 144100, "pct": -2.7, "label": "Beschäftigte Verarbeitendes Gewerbe (H1 2026 ggü. Vorjahr)", "source": "destatis_auto_2026" },
-    "insolvencies2025": { "value": 24064, "change": 10.3, "label": "Beantragte Unternehmensinsolvenzen 2025", "note": "höchster Stand seit 2014", "source": "destatis_insolvenzen_2025" }
+    "autoJobsLost": {
+      "value": 42300,
+      "label": "Stellen in der Autoindustrie (H1 2026 ggü. Vorjahr)",
+      "note": "niedrigster Stand seit 2005",
+      "source": "destatis_auto_2026"
+    },
+    "manufacturingJobsLost": {
+      "value": 144100,
+      "pct": -2.7,
+      "label": "Beschäftigte Verarbeitendes Gewerbe (H1 2026 ggü. Vorjahr)",
+      "source": "destatis_auto_2026"
+    },
+    "insolvencies2025": {
+      "value": 24064,
+      "change": 10.3,
+      "label": "Beantragte Unternehmensinsolvenzen 2025",
+      "note": "höchster Stand seit 2014",
+      "source": "destatis_insolvenzen_2025"
+    },
+    "relocation2026": {
+      "label": "Große Industrieunternehmen (>500 Beschäftigte), die bereits Produktion ins Ausland verlagern",
+      "value": "jedes dritte",
+      "measure": "Umfrage",
+      "source": "dihk_2026"
+    }
   },
   "purchasingPower": {
-    "cpi2025": { "value": 121.9, "base": "2020 = 100", "label": "Verbraucherpreisindex 2025 (Jahresdurchschnitt)", "source": "destatis_vpi_2025" },
-    "valueOf100Euro": { "value": 82, "label": "Kaufkraft von 100 € (2020) im Jahr 2025", "calc": "100 / 1,219 = 82,0 €", "source": "destatis_vpi_2025" },
+    "cpi2025": {
+      "value": 121.9,
+      "base": "2020 = 100",
+      "label": "Verbraucherpreisindex 2025 (Jahresdurchschnitt)",
+      "source": "destatis_vpi_2025"
+    },
+    "valueOf100Euro": {
+      "value": 82,
+      "label": "Kaufkraft von 100 € (2020) im Jahr 2025",
+      "calc": "100 / 1,219 = 82,0 €",
+      "source": "destatis_vpi_2025"
+    },
     "foodIndex": {
       "label": "Nahrungsmittelpreise (2020 = 100)",
       "items": [
-        { "year": "2020", "value": 100.0 },
-        { "year": "2021", "value": 103.1 },
-        { "year": "2022", "value": 116.0 },
-        { "year": "2023", "value": 130.3 },
-        { "year": "2024", "value": 132.8 },
-        { "year": "2025", "value": 136.1, "note": "Jan.–Sep." }
+        {
+          "year": "2020",
+          "value": 100.0
+        },
+        {
+          "year": "2021",
+          "value": 103.1
+        },
+        {
+          "year": "2022",
+          "value": 116.0
+        },
+        {
+          "year": "2023",
+          "value": 130.3
+        },
+        {
+          "year": "2024",
+          "value": 132.8
+        },
+        {
+          "year": "2025",
+          "value": 136.1,
+          "note": "Jan.–Sep."
+        }
       ],
       "source": "destatis_nahrungsmittel"
     },
-    "inflation2025": { "value": 2.2, "unit": "%", "source": "destatis_vpi_2025" },
-    "realWages2025": { "value": 1.9, "unit": "%", "note": "Reallohnindex 2025 etwa auf Niveau von 2019", "source": "destatis_reallohn_2025" },
+    "inflation2025": {
+      "value": 2.2,
+      "unit": "%",
+      "source": "destatis_vpi_2025"
+    },
+    "realWages2025": {
+      "value": 1.9,
+      "unit": "%",
+      "note": "Reallohnindex 2025 etwa auf Niveau von 2019",
+      "source": "destatis_reallohn_2025"
+    },
     "taxWedge2025": {
       "label": "Steuer- und Abgabenlast (Single, Durchschnittslohn, % der Arbeitskosten)",
       "unit": "%",
       "items": [
-        { "name": "Belgien", "value": 52.5 },
-        { "name": "Deutschland", "value": 49.3, "highlight": true },
-        { "name": "Frankreich", "value": 47.2 },
-        { "name": "OECD-Ø", "value": 35.1 }
+        {
+          "name": "Belgien",
+          "value": 52.5
+        },
+        {
+          "name": "Deutschland",
+          "value": 49.3,
+          "highlight": true
+        },
+        {
+          "name": "Frankreich",
+          "value": 47.2
+        },
+        {
+          "name": "OECD-Ø",
+          "value": 35.1
+        }
       ],
       "source": "oecd_taxing_wages_2026"
+    },
+    "cpiSince2020": {
+      "value": 21.9,
+      "unit": "%",
+      "label": "Verbraucherpreise 2025 ggü. 2020 (VPI 121,9; 2020 = 100)",
+      "source": "destatis_vpi_2025"
     }
   },
   "bureaucracy": {
-    "costs": { "value": 64, "unit": "Mrd. €/Jahr", "label": "Bürokratiekosten der Wirtschaft (Informationspflichten)", "source": "nkr_2025" },
-    "ifoLoss": { "value": 146, "unit": "Mrd. €/Jahr", "label": "Entgangene Wirtschaftsleistung durch Bürokratie (Schätzung, bis zu)", "source": "ifo_buerokratie_2024" },
+    "costs": {
+      "value": 64,
+      "unit": "Mrd. €/Jahr",
+      "label": "Bürokratiekosten der Wirtschaft (Informationspflichten)",
+      "source": "nkr_2025"
+    },
+    "ifoLoss": {
+      "value": 146,
+      "unit": "Mrd. €/Jahr",
+      "label": "Entgangene Wirtschaftsleistung durch Bürokratie (Schätzung, bis zu)",
+      "source": "ifo_buerokratie_2024"
+    },
     "digitalPublicServices": {
       "label": "Digitale Verwaltungsleistungen für Bürger (Score 0–100)",
       "unit": "",
       "items": [
-        { "name": "Estland", "value": 96.1 },
-        { "name": "EU-Ø", "value": 82.3 },
-        { "name": "Deutschland", "value": 78.9, "highlight": true }
+        {
+          "name": "Estland",
+          "value": 96.1
+        },
+        {
+          "name": "EU-Ø",
+          "value": 82.3
+        },
+        {
+          "name": "Deutschland",
+          "value": 78.9,
+          "highlight": true
+        }
       ],
       "source": "eu_digital_decade_2025"
     }
   },
   "demography": {
-    "workingAge2024": { "value": 51.2, "unit": "Mio.", "label": "Menschen im Alter 20–66 (2024)", "source": "destatis_bev_2025" },
-    "workingAge2070": { "low": 37.1, "mid": 41.2, "high": 45.3, "unit": "Mio.", "label": "20–66-Jährige 2070 (Varianten nach Zuwanderung)", "source": "destatis_bev_2025" },
+    "workingAge2024": {
+      "value": 51.2,
+      "unit": "Mio.",
+      "label": "Menschen im Alter 20–66 (2024)",
+      "source": "destatis_bev_2025"
+    },
+    "workingAge2070": {
+      "low": 37.1,
+      "mid": 41.2,
+      "high": 45.3,
+      "unit": "Mio.",
+      "label": "20–66-Jährige 2070 (Varianten nach Zuwanderung)",
+      "source": "destatis_bev_2025"
+    },
     "oldAgeRatio": {
       "label": "Menschen ab 67 je 100 Personen im Alter 20–66",
       "items": [
-        { "year": "2024", "value": 33 },
-        { "year": "2070", "low": 43, "high": 61 }
+        {
+          "year": "2024",
+          "value": 33
+        },
+        {
+          "year": "2070",
+          "low": 43,
+          "high": 61
+        }
       ],
       "source": "destatis_bev_2025"
     }
   },
   "infrastructure": {
-    "bridges": { "value": 4000, "of": 28000, "label": "Sanierungsbedürftige Autobahnbrücken (von rund 28.000)", "source": "bmv_bruecken" },
-    "rail2025": { "value": 60.1, "prev": 62.5, "unit": "%", "label": "Pünktlichkeit DB-Fernverkehr 2025 (≤ 5:59 min)", "source": "db_bilanz_2025" },
-    "municipalBacklog": { "value": 231.2, "prev": 215.7, "schools": 68.9, "roads": 53.7, "unit": "Mrd. €", "label": "Kommunaler Investitionsrückstand (wahrgenommen)", "source": "kfw_kommunalpanel_2026" }
+    "bridges": {
+      "value": 4000,
+      "of": 28000,
+      "label": "Sanierungsbedürftige Autobahnbrücken (von rund 28.000)",
+      "source": "bmv_bruecken"
+    },
+    "rail2025": {
+      "value": 60.1,
+      "prev": 62.5,
+      "unit": "%",
+      "label": "Pünktlichkeit DB-Fernverkehr 2025 (≤ 5:59 min)",
+      "source": "db_bilanz_2025"
+    },
+    "municipalBacklog": {
+      "value": 231.2,
+      "prev": 215.7,
+      "schools": 68.9,
+      "roads": 53.7,
+      "unit": "Mrd. €",
+      "label": "Kommunaler Investitionsrückstand (wahrgenommen)",
+      "source": "kfw_kommunalpanel_2026"
+    }
   },
   "potential": {
-    "rdShare2024": { "value": 3.17, "unit": "% des BIP", "label": "Ausgaben für Forschung & Entwicklung 2024", "note": "höchster Wert seit 1995", "source": "destatis_fue_2024" },
-    "renewables2025": { "value": 55.1, "unit": "%", "label": "Erneuerbare am Bruttostromverbrauch 2025", "source": "uba_ee_2025" },
-    "gdpQ3_2026": { "value": 0.2, "unit": "%", "label": "BIP Q3 2026 ggü. Vorquartal", "source": "destatis_q3_2026" }
+    "rdShare2024": {
+      "value": 3.17,
+      "unit": "% des BIP",
+      "label": "Ausgaben für Forschung & Entwicklung 2024",
+      "note": "höchster Wert seit 1995",
+      "source": "destatis_fue_2024"
+    },
+    "renewables2025": {
+      "value": 55.1,
+      "unit": "%",
+      "label": "Erneuerbare am Bruttostromverbrauch 2025",
+      "source": "uba_ee_2025"
+    },
+    "gdpQ3_2026": {
+      "value": 0.2,
+      "unit": "%",
+      "label": "BIP Q3 2026 ggü. Vorquartal",
+      "source": "destatis_q3_2026"
+    }
   }
 }

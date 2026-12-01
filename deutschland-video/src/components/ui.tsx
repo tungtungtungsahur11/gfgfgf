@@ -290,3 +290,49 @@ export const Panel: React.FC<{ children: React.ReactNode; style?: React.CSSPrope
     {children}
   </div>
 );
+
+/** Kraftvolles Einzelwort: Zoom-Slam mit Unschaerfe und kurzem Nachbeben */
+export const Slam: React.FC<{
+  text: string;
+  at: number;
+  size?: number;
+  color?: string;
+  top?: number;
+  out?: number;
+  align?: "left" | "center";
+  shake?: number;
+  tracking?: number;
+  weight?: number;
+}> = ({ text, at, size = 150, color = COLORS.white, top = 700, out, align = "center", shake = 1, tracking, weight = 900 }) => {
+  const frame = useCurrentFrame();
+  if (frame < at - 1) return null;
+  const s = springAt(frame, at, "pop");
+  const o = out !== undefined ? prog(frame, out, 12, EASE.in) : 0;
+  if (o >= 1) return null;
+  const k = Math.max(0, 1 - (frame - at) / 18);
+  const sx = Math.sin(frame * 2.7) * 14 * k * shake;
+  const sy = Math.cos(frame * 3.1) * 9 * k * shake;
+  return (
+    <div
+      style={{
+        position: "absolute",
+        top,
+        left: SAFE.left,
+        width: SAFE.contentRight - SAFE.left,
+        textAlign: align,
+        fontFamily: FONTS.display,
+        fontWeight: weight,
+        fontSize: size,
+        lineHeight: 0.98,
+        letterSpacing: tracking ?? -size * 0.035,
+        color,
+        opacity: Math.min(1, s * 1.6) * (1 - o),
+        transform: `translate(${sx}px, ${sy - o * 40}px) scale(${1.45 - 0.45 * s + o * 0.08})`,
+        filter: (1 - s) * 14 + o * 12 > 0.5 ? `blur(${(1 - s) * 14 + o * 12}px)` : undefined,
+        textShadow: color !== COLORS.white ? `0 0 50px ${color}55` : undefined,
+      }}
+    >
+      {text}
+    </div>
+  );
+};

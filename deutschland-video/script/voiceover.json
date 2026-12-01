@@ -1,188 +1,274 @@
 {
   "_doc": [
-    "Sprechertext je Szene. Markup fuer Untertitel:",
-    "  [Anzeige|Gesprochen|farbe]  -> Untertitel zeigt 'Anzeige', TTS spricht 'Gesprochen' (z. B. Zahlen).",
-    "  *Wort*  -> rot hervorgehoben (negative Entwicklung)",
-    "  ^Wort^  -> gold hervorgehoben (historische Staerke / Schluesselbegriff)",
-    "  +Wort+  -> gruen hervorgehoben (positive Entwicklung)",
-    "  farbe in [...]: r | g | y (gold) | w",
-    "pauseAfter: Pause in Sekunden nach dem Satz (Dramaturgie)."
+    "Sprechertext v2 (Kurzdoku, ~65 s) mit Regieanweisungen – Regie wird NICHT gesprochen.",
+    "Markup Untertitel: [Anzeige|Gesprochen|farbe]  *rot*  ^gold^  +gruen+",
+    "rate: Sprechtempo (VITS length_scale; >1 = langsamer/intensiver, <1 = schneller)",
+    "emph: Woerter, die gedehnt und lauter betont werden (Faktor emphStretch, +emphGainDb)",
+    "pauseAfter: dramaturgische Pause in Sekunden",
+    "beat: Satzanfang wird auf das Musikraster (Achtel) quantisiert",
+    "pauseScale: globaler Faktor auf alle pauseAfter"
   ],
-  "lengthScale": 1.01,
-  "sentenceGap": 0.24,
-  "sceneGap": 0.4,
+  "bpm": 92,
+  "baseRate": 0.86,
+  "emphStretch": 1.3,
+  "emphGainDb": 2.0,
+  "minGap": 0.14,
+  "candidates": 5,
   "scenes": [
     {
       "id": "hook",
-      "title": "Der Hook",
-      "minDuration": 6,
-      "leadIn": 0.45,
+      "title": "Deutschland",
+      "leadIn": 0.35,
       "sentences": [
         {
-          "text": "Deutschland galt jahrzehntelang als ^wirtschaftlicher^ ^Motor^ Europas."
+          "text": "^Deutschland.^",
+          "rate": 1.25,
+          "emph": [
+            "Deutschland"
+          ],
+          "pauseAfter": 0.75
         },
         {
-          "text": "Doch dieses Erfolgsmodell gerät zunehmend *unter* *Druck.*",
-          "pauseAfter": 0.35
+          "text": "Wie eine ^Wirtschaftsmacht,^",
+          "rate": 1.12,
+          "emph": [
+            "Wirtschaftsmacht"
+          ],
+          "pauseAfter": 0.45
+        },
+        {
+          "text": "langsam *zerfällt.*",
+          "rate": 1.22,
+          "emph": [
+            "zerfällt"
+          ],
+          "pauseAfter": 0.6
         }
       ]
     },
     {
-      "id": "stagnation",
-      "title": "Die wirtschaftliche Stagnation",
-      "minDuration": 8,
+      "id": "vergangenheit",
+      "title": "Einst",
       "sentences": [
         {
-          "text": "[2025|Zweitausendfünfundzwanzig] wuchs Deutschlands Wirtschaft um magere [0,2 %|null Komma zwei Prozent|r]."
+          "text": "Einst der ^wirtschaftliche^ ^Motor^ Europas.",
+          "rate": 1.04,
+          "emph": [
+            "Motor"
+          ],
+          "pauseAfter": 0.2
         },
         {
-          "text": "Die [USA|U S A] schafften [2,1 %|zwei Komma eins|g], der Euroraum [1,4 %|eins Komma vier|w]."
+          "text": "Bewundert für seine ^Industrie,^ seine ^Ingenieure^ und seinen ^Wohlstand.^",
+          "rate": 0.98,
+          "pauseAfter": 0.25
         },
         {
-          "text": "Investitionen in Maschinen gingen sogar *zurück.*"
+          "text": "Doch dieses Erfolgsmodell gerät *ins* *Wanken.*",
+          "rate": 1.08,
+          "emph": [
+            "Wanken"
+          ],
+          "pauseAfter": 0.45
         }
       ]
     },
     {
       "id": "industrie",
-      "title": "Die deutsche Industrie",
-      "minDuration": 8,
+      "title": "Industrie",
       "sentences": [
         {
-          "text": "Besonders betroffen: die ^Industrie.^"
+          "text": "Die Wirtschaft *stagniert.*",
+          "rate": 1.1,
+          "emph": [
+            "stagniert"
+          ],
+          "pauseAfter": 0.2
         },
         {
-          "text": "Strom kostet hier *fast* *doppelt* so viel wie in den [USA.|U S A.]"
+          "text": "Die Industrie steht *unter* *Druck.*",
+          "rate": 1.06,
+          "emph": [
+            "Druck"
+          ],
+          "pauseAfter": 0.2
         },
         {
-          "text": "Die Autobranche strich binnen eines Jahres über [40.000|vierzigtausend|r] *Stellen.*"
+          "text": "Unternehmen streichen *Stellen*",
+          "rate": 0.98,
+          "pauseAfter": 0.05
         },
         {
-          "text": "Und es gab so viele *Firmenpleiten* wie seit über zehn Jahren nicht.",
+          "text": "und verlagern teilweise ihre Produktion ins *Ausland.*",
+          "rate": 1.0,
+          "emph": [
+            "Ausland"
+          ],
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "id": "alltag",
+      "title": "Geldbeutel",
+      "sentences": [
+        {
+          "text": "Und während Unternehmen *kämpfen,*",
+          "rate": 1.0,
+          "pauseAfter": 0.05
+        },
+        {
+          "text": "spüren Millionen Menschen die Folgen im eigenen *Geldbeutel.*",
+          "rate": 1.0,
+          "emph": [
+            "Geldbeutel"
+          ],
+          "pauseAfter": 0.3
+        },
+        {
+          "text": "*Wohnen.*",
+          "rate": 1.12,
+          "pauseAfter": 0.22
+        },
+        {
+          "text": "*Lebensmittel.*",
+          "rate": 1.1,
+          "pauseAfter": 0.22
+        },
+        {
+          "text": "*Energie.*",
+          "rate": 1.12,
+          "pauseAfter": 0.3
+        },
+        {
+          "text": "Vieles ist *teurer* geworden.",
+          "rate": 1.06,
+          "emph": [
+            "teurer"
+          ],
+          "pauseAfter": 0.45
+        }
+      ]
+    },
+    {
+      "id": "tiefer",
+      "title": "Tiefer",
+      "sentences": [
+        {
+          "text": "Doch das Problem reicht ^tiefer.^",
+          "rate": 1.14,
+          "emph": [
+            "tiefer"
+          ],
+          "pauseAfter": 0.35
+        },
+        {
+          "text": "*Marode* Infrastruktur.",
+          "rate": 1.04,
           "pauseAfter": 0.15
-        }
-      ]
-    },
-    {
-      "id": "kaufkraft",
-      "title": "Die Bevölkerung verliert Kaufkraft",
-      "minDuration": 8,
-      "sentences": [
-        {
-          "text": "Im Alltag kosten Lebensmittel rund *ein* *Drittel* *mehr* als [2020.|zweitausendzwanzig.]"
         },
         {
-          "text": "Hundert Euro von damals sind heute nur noch [82 €|zweiundachtzig|r] wert."
+          "text": "*Langsame* Digitalisierung.",
+          "rate": 1.04,
+          "pauseAfter": 0.15
         },
         {
-          "text": "Zwar steigen die [Reallöhne|Real Löhne|g] wieder, doch fast [50 %|fünfzig Prozent|r] der Arbeitskosten gehen an Steuern und Abgaben."
-        }
-      ]
-    },
-    {
-      "id": "buerokratie",
-      "title": "Bürokratie und Digitalisierung",
-      "minDuration": 8,
-      "sentences": [
-        {
-          "text": "Dazu kommt die ^Bürokratie.^"
+          "text": "*Bürokratische* Hürden.",
+          "rate": 1.04,
+          "pauseAfter": 0.2
         },
         {
-          "text": "Allein Berichtspflichten kosten Unternehmen rund [64 Mrd. €|vierundsechzig Milliarden Euro|r] im Jahr."
-        },
-        {
-          "text": "Bei digitalen Behördendiensten liegt Deutschland *unter* dem [EU-Schnitt,|E U Schnitt,] weit hinter +Estland.+"
-        }
-      ]
-    },
-    {
-      "id": "demografie",
-      "title": "Der demografische Wandel",
-      "minDuration": 8,
-      "sentences": [
-        {
-          "text": "Gleichzeitig ^altert^ die Gesellschaft."
-        },
-        {
-          "text": "Auf hundert Erwerbsfähige kommen heute [33|dreiunddreißig|y] Menschen im Rentenalter, bis [2070|zweitausendsiebzig] könnten es bis zu [61|einundsechzig|r] sein."
-        },
-        {
-          "text": "Das belastet Renten und Arbeitsmarkt."
-        },
-        {
-          "text": "Qualifizierte +Zuwanderung+ wird zur Schlüsselfrage."
-        }
-      ]
-    },
-    {
-      "id": "infrastruktur",
-      "title": "Infrastruktur und Bildung",
-      "minDuration": 8,
-      "sentences": [
-        {
-          "text": "Auch die ^Infrastruktur^ zeigt Risse."
-        },
-        {
-          "text": "Über [4.000|viertausend|r] Autobahnbrücken gelten als *sanierungsbedürftig.*"
-        },
-        {
-          "text": "Nur [60 %|sechzig Prozent|r] der Fernzüge sind pünktlich."
-        },
-        {
-          "text": "Und den Kommunen fehlen über [230 Mrd. €|zweihundertdreißig Milliarden Euro|r] an Investitionen, vor allem für Schulen."
+          "text": "Und eine Gesellschaft, die immer ^älter^ wird.",
+          "rate": 1.06,
+          "emph": [
+            "älter"
+          ],
+          "pauseAfter": 0.45
         }
       ]
     },
     {
       "id": "ursachen",
-      "title": "Warum ist es so weit gekommen?",
-      "minDuration": 8,
+      "title": "Versäumnisse",
       "sentences": [
         {
-          "text": "Die Ursachen liegen nicht in einer ^einzigen^ ^Regierung^ oder Entscheidung."
+          "text": "Das alles ist nicht über ^Nacht^ entstanden.",
+          "rate": 1.06,
+          "emph": [
+            "Nacht"
+          ],
+          "pauseAfter": 0.25
         },
         {
-          "text": "Es ist das ^Zusammenspiel^ vieler Entwicklungen, aufgebaut über *Jahrzehnte.*",
-          "pauseAfter": 0.3
+          "text": "Es ist das Ergebnis jahrelanger *Versäumnisse,*",
+          "rate": 1.02,
+          "emph": [
+            "Versäumnisse"
+          ],
+          "pauseAfter": 0.08
+        },
+        {
+          "text": "internationaler *Krisen*",
+          "rate": 1.02,
+          "pauseAfter": 0.08
+        },
+        {
+          "text": "und eines tiefgreifenden wirtschaftlichen ^Wandels.^",
+          "rate": 1.06,
+          "emph": [
+            "Wandels"
+          ],
+          "pauseAfter": 0.9
         }
       ]
     },
     {
-      "id": "potenzial",
-      "title": "Ist Deutschland noch zu retten?",
-      "minDuration": 8,
+      "id": "wendung",
+      "title": "Nicht am Ende",
       "sentences": [
         {
-          "text": "Doch Deutschland ist +nicht+ +am+ +Ende.+",
-          "pauseAfter": 0.15
+          "text": "Doch Deutschland ist noch lange +nicht+ +am+ +Ende.+",
+          "rate": 1.12,
+          "emph": [
+            "nicht",
+            "Ende"
+          ],
+          "pauseAfter": 0.45
         },
         {
-          "text": "In der Forschung gehört es zur +Spitze+ Europas, mehr als die Hälfte des Stroms ist +erneuerbar,+ und der ^Mittelstand^ bleibt stark."
-        },
-        {
-          "text": "Die entscheidende Frage: Gelingen die nötigen Reformen ^rechtzeitig?^",
-          "pauseAfter": 0.3
+          "text": "Die entscheidende Frage ist eine ^andere.^",
+          "rate": 1.14,
+          "emph": [
+            "andere"
+          ],
+          "pauseAfter": 0.55
         }
       ]
     },
     {
-      "id": "ende",
-      "title": "Das Ende",
-      "minDuration": 8,
-      "tail": 2.8,
+      "id": "frage",
+      "title": "Abstieg oder Neuanfang",
+      "tail": 2.5,
       "sentences": [
         {
-          "text": "Die Frage ist nicht nur, was Deutschland *verloren* hat.",
-          "pauseAfter": 0.2
+          "text": "Schafft Deutschland den +Wandel?+",
+          "rate": 1.14,
+          "emph": [
+            "Wandel"
+          ],
+          "pauseAfter": 0.75
         },
         {
-          "text": "Sondern auch, was es aus seiner ^Zukunft^ macht.",
-          "pauseAfter": 0.7
-        },
-        {
-          "text": "Wie siehst du Deutschlands ^Zukunft?^"
+          "text": "Oder verliert es endgültig den *Anschluss?*",
+          "rate": 1.1,
+          "emph": [
+            "endgültig",
+            "Anschluss"
+          ],
+          "pauseAfter": 0.3
         }
       ]
     }
-  ]
+  ],
+  "pauseScale": 0.5
 }

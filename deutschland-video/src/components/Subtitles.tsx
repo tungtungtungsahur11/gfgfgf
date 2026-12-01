@@ -2,6 +2,7 @@ import React from "react";
 import { AbsoluteFill, interpolate, spring, useCurrentFrame } from "remotion";
 import { COLORS, FONTS, SAFE, SPRING, VIDEO, toneColor } from "../config/design";
 import { timeline } from "../lib/timeline";
+import music from "../data/music.json";
 
 /**
  * Wortgenau synchronisierte Untertitel (3–6 Woerter je Block).
@@ -13,9 +14,11 @@ export const Subtitles: React.FC = () => {
   const frame = useCurrentFrame();
   const t = frame / VIDEO.fps;
   const { chunks, words } = timeline;
-  // Bei der grossen Schlussfrage keine doppelten Untertitel
-  const finalAsk = words.find((w) => w.scene === "ende" && w.display === "Wie");
-  if (finalAsk && t >= finalAsk.start - 0.1) return null;
+  // Ab dem finalen Musik-Hit uebernimmt die Grosstypografie
+  if (t >= music.final - 0.05) return null;
+  // In der Schlussszene steht der gesprochene Text bereits als Grosstypografie im Bild
+  const frageStart = timeline.scenes.find((s) => s.id === "frage")?.start ?? Infinity;
+  if (t >= frageStart + 0.2) return null;
   const idx = chunks.findIndex((c, i) => {
     const next = chunks[i + 1];
     const hideAt = next ? Math.min(next.start - 0.02, c.end + 0.7) : c.end + 0.9;

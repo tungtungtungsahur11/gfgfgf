@@ -7,7 +7,7 @@ Gebaut mit **Remotion (React + TypeScript)**, lokaler **Coqui-TTS-Sprecherstimme
 |---|---|
 | Format | 9:16, 1080 × 1920 px |
 | Framerate | 60 fps |
-| Länge | ≈ 120 s (Länge folgt automatisch der Sprecherspur) |
+| Länge | ≈ 66 s (Länge folgt automatisch der Sprecherspur) |
 | Video / Audio | H.264 High Profile, yuv420p · AAC 320 kbit/s, 48 kHz, −14 LUFS |
 | Sprache | Deutsch, männlicher Sprecher, wortgenau synchronisierte Untertitel |
 | Ergebnis | `out/deutschland-wendepunkt.mp4` (+ `out/cover.jpg`); fertige Fassung liegt in `release/` |
@@ -54,21 +54,33 @@ src/
   data/sources.json            Quellenverzeichnis (wird im Video eingeblendet)
   data/timeline.json           erzeugt: Szenen-, Satz- und Wort-Timing
   components/                  Diagramme, Karte, Illustrationen, Untertitel, Ebenen
-  scenes/Scene01…Scene10       je eine Komponente pro Szene
+  scenes/S1Hook … S8Frage      je eine Komponente pro Szene
   Video.tsx                    Komposition: Szenen, Übergänge, Voiceover, Musik, SFX
 SOURCES.md                     Quellen- und Methodikübersicht
 ```
+
+## Version 2: Dramaturgie, Stimme und Musik
+
+**Storyboard (8 Szenen):** Hook „Deutschland … zerfällt“ → Einst (Motor Europas) → Heute (Stagnation, Industrie, Stellen, Ausland) → Geldbeutel (Wohnen · Lebensmittel · Energie) → Tiefer (Infrastruktur · Digitalisierung · Bürokratie · Alterung) → Ursachen (Zeitleiste, Höhepunkt) → Wendung (Musik bricht ab) → Frage (Abstieg oder Neuanfang?).
+
+**Sprechregie** (`script/voiceover.json`, nichts davon wird mitgesprochen):
+* `rate` je Satz: Schlüsselaussagen langsamer (bis 1,25), Übergänge schneller (≈ 0,95)
+* `emph`: Betonungswörter werden über die vom Modell vorhergesagten Phonemdauern um 30 % gedehnt und um +2 dB angehoben
+* `pauseAfter`: dramaturgische Pausen (z. B. nach „Deutschland.“ und nach „Schafft Deutschland den Wandel?“)
+* Je Satz werden 5 Takes erzeugt. Automatisch gewählt wird der mit der größten Tonhöhenvariation, also der am wenigsten monotone; Ausreißer beim Tempo werden verworfen.
+* Satzanfänge werden auf das Achtelraster der Musik (92 BPM) gelegt. Dadurch fallen Schnitte, Stimme und Musik zusammen.
+* Mastering: Entrauschen (afftdn), Tieferlegen um ≈ 1,2 Halbtöne mit erhaltenen Formanten, EQ (Wärme 115 Hz, Schlammabsenkung 330 Hz, Präsenz 3,4 kHz), De-Esser, Kompressor, Limiter. Der Endmix wird zweistufig auf −14 LUFS normalisiert, True Peak ≤ −1 dBTP.
+
+**Score** (`scripts/generate_music_sfx.py`): Er ist vollständig synthetisiert und damit lizenzfrei: Sub-Drone, Uhr-Ticken, Pulsbass in Achteln und Sechzehnteln, Streicherflächen, Spiccato- und Tremolo-Streicher, Braams, Taiko-Rhythmus, aufsteigende Synth-Arpeggios, Riser und Swells. Der Spannungsbogen folgt den tatsächlichen Szenengrenzen. Gezielte Stille gibt es vor „zerfällt“, nach dem Höhepunkt und vor dem finalen Hit. Unter der Stimme wird die Musik automatisch um 9 dB abgesenkt, die Hits um 4 dB. Alle Hit-Zeitpunkte landen in `src/data/music.json`; das Bild reagiert darauf mit Zoom-Punch, Lichtblitz und rotem Glühen.
+
+**ElevenLabs (optional):** Das Projekt ist darauf vorbereitet, die Stimme zu ersetzen. Der hinterlegte API-Key hatte allerdings keine Berechtigung für „Text to Speech“. Mit einem Key, der diese Berechtigung hat, lässt sich `public/audio/voiceover.wav` über den Endpunkt `/v1/text-to-speech/{voice_id}/with-timestamps` erzeugen. Die Zeichen-Zeitstempel ersetzen dann die Wortzeiten in `timeline.json`.
 
 ## So funktioniert die Synchronisation
 
 1. `generate_voiceover.py` synthetisiert jeden Satz einzeln mit dem VITS-Modell.
 2. Das Modell liefert für jedes Phonem eine vorhergesagte Dauer. Über die Leerzeichen-Token ergeben sich daraus **exakte Wortgrenzen**. Eine nachträgliche Spracherkennung ist nicht nötig.
-3. Pausen und Mindestlängen je Szene ergeben die Szenengrenzen → `timeline.json`.
-4. In den Szenen werden Animationen über `cue("szene", "Wort")` an gesprochene Wörter gekoppelt. Ändert sich der Text, wandern Grafiken, Untertitel, Musik-Ducking und SFX automatisch mit.
-
-Markup in `script/voiceover.json`:
-`[0,2 %|null Komma zwei Prozent|r]` → Untertitel zeigt „0,2 %“ in Rot, gesprochen wird der ausgeschriebene Text.
-`*Wort*` rot · `^Wort^` gold · `+Wort+` grün.
+3. Die Satzanfänge werden auf das Beat-Raster gelegt, daraus ergeben sich die Szenengrenzen → `timeline.json`.
+4. In den Szenen werden Animationen über `cue("szene", "Wort")` an gesprochene Wörter gekoppelt.
 
 ## Design
 
@@ -80,7 +92,7 @@ Markup in `script/voiceover.json`:
 ## Audio
 
 * **Stimme:** Coqui TTS, Modell `tts_models/de/thorsten/vits` (Thorsten-Voice, CC0). Nachbearbeitung mit FFmpeg: leicht tiefer gelegt (Formanten erhalten), EQ, Kompressor, −16 LUFS.
-* **Musik:** in Python synthetisiert (Drone, Pads, Puls, Arpeggio), dramaturgisch an die Szenen gekoppelt und unter der Stimme automatisch um 7,5 dB abgesenkt. Es werden keine Fremdsamples verwendet, daher gibt es keine Lizenzfragen.
+* **Musik:** cineastischer Score, vollständig in Python synthetisiert (Details siehe Version 2). Es werden keine Fremdsamples verwendet, daher gibt es keine Lizenzfragen.
 * **SFX:** Bass-Hit, Whoosh, Klick, Tick, Impact, Rolltor, Riser, Glitch, Papier. Alles synthetisiert.
 
 ## Abhängigkeiten, Lizenzen und transparente Hinweise
