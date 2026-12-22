@@ -30,6 +30,7 @@ Ein Muster beginnt als **Verdacht**. Erst mit drei verschiedenen Belegen und nac
 
 ## Grenzen
 - Die Agenten lesen Texte und Zahlen über Trends, sie schauen keine Videos an.
+- TikTok-Profile sind lesbar, Videolisten und Trend-Ranglisten derzeit nicht. Trends kommen deshalb vor allem aus der Websuche.
 - Der Versand erzeugt nur Entwürfe. Er ist gegen einen Testserver geprüft, noch nicht mit echtem TikTok-Konto.
 - Fertige Videodateien werden nicht in git gespeichert.
 
