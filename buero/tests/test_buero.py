@@ -115,3 +115,9 @@ def test_hochladen_nur_frei_und_nur_einmal(buero):
     with pytest.raises(ValueError, match="schon hochgeladen"):
         h.hochladen("v1", url)
     srv.shutdown()
+
+
+def test_woerter_bleiben_in_ihrem_satz():
+    w = ton.woerter_aus_saetzen([("Hallo du.", 0, 1), ("Und tschüss.", 1.2, 2)])
+    assert [x[0] for x in w] == ["Hallo", "du.", "Und", "tschüss."]
+    assert w[1][2] == pytest.approx(1) and w[2][1] == 1.2 and w[3][2] == pytest.approx(2)

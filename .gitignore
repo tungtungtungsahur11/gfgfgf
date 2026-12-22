@@ -2,3 +2,4 @@ __pycache__/
 .pytest_cache/
 buero/videos/*/video.mp4
 buero/videos/*/.stimme/
+buero/.stimmen/

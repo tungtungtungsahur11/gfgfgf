@@ -11,6 +11,7 @@ import ton
 BUERO = Path(__file__).parent
 FPS = 30
 TEMPO = {"schnell": 2, "erzaehlend": 4, "erklaerend": 3}   # Wörter pro Untertitel
+SPRECHTEMPO = {"schnell": .84, "erzaehlend": .95, "erklaerend": .9}   # kleiner = schneller
 
 
 def pruefe_drehbuch(d, ordner):
@@ -105,7 +106,10 @@ def schneiden(vid, ohne_stimme=False):
             mp3, w = None, ton.woerter_geschaetzt(s["text"])
             laenge = w[-1][2] + .35
         else:
-            mp3, w = ton.sprechen(s["text"], d.get("stimme_id") or kanal["stimme_id"], ordner / ".stimme")
+            if kanal.get("stimme", "thorsten") == "thorsten":
+                mp3, w = ton.sprechen_lokal(s["text"], SPRECHTEMPO[d.get("stil", "erklaerend")], ordner / ".stimme")
+            else:
+                mp3, w = ton.sprechen(s["text"], d.get("stimme_id") or kanal["stimme_id"], ordner / ".stimme")
             laenge = max(dauer(mp3), w[-1][2]) + .2
         bilder = round(laenge * FPS)
         laenge = bilder / FPS

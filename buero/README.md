@@ -25,7 +25,7 @@ Ein Muster beginnt als **Verdacht**. Erst mit drei verschiedenen Belegen und nac
 
 ## Voraussetzungen
 - Python 3, ffmpeg, Node mit Playwright
-- Stimme: ElevenLabs-Schlüssel mit dem Recht „Text to Speech“, sonst `--ohne-stimme`
+- Stimme: `bash buero/stimme_einrichten.sh` holt die kostenlose deutsche Stimme „Thorsten“ (CC0). Alternative: in `kanal.json` `"stimme": "elevenlabs"` setzen, dafür braucht der Schlüssel das Recht „Text to Speech“
 - Versand: TikTok-Entwickler-App mit dem Recht `video.upload`, sonst Video von Hand hochladen
 
 ## Grenzen

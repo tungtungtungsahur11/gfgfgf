@@ -14,6 +14,8 @@ Du bist die Schichtleitung: Du startest die Agenten mit dem Agent-Werkzeug (`sub
 Gleichzeitige Arbeit: Agenten derselben Zeile zusammen in einer Nachricht starten, dann auf alle warten. Jeder Auftrag enthält alles Nötige, denn Agenten kennen das Gespräch nicht. Kennt das System die Agententypen nicht, muss der Mensch eine neue Sitzung starten.
 
 ## Vorher
+Führe `bash buero/stimme_einrichten.sh` aus (holt einmal pro Umgebung die lokale Stimme, etwa 1 Minute).
+
 Lies `buero/kanal.json`. Ist `thema` leer und steht keins in der Eingabe, frag nach Thema und Zielgruppe und speichere die Antwort dort.
 
 ## Große Schicht (alle 20)

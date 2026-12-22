@@ -1,5 +1,5 @@
 """Stimme (ElevenLabs) und selbst erzeugte, rechtefreie Musik."""
-import array, base64, hashlib, json, math, os, urllib.error, urllib.request, wave
+import array, base64, hashlib, json, math, os, subprocess, urllib.error, urllib.request, wave
 from pathlib import Path
 
 
@@ -33,6 +33,51 @@ def woerter_geschaetzt(text):
         out.append((w, t, t + d))
         t += d
     return out
+
+
+def woerter_aus_saetzen(saetze):
+    """Satzgrenzen sind gemessen, Wörter darin nach Länge verteilt."""
+    out = []
+    for satz, a, b in saetze:
+        ws = satz.split()
+        gew = [len(w) + 1.5 + (2 if w[-1] in ",;" else 0) for w in ws]
+        t = a
+        for w, g in zip(ws, gew):
+            d = (b - a) * g / sum(gew)
+            out.append((w, t, t + d))
+            t += d
+    return out
+
+
+# Nachbearbeitung: Rumpeln weg, etwas Wärme und Klarheit, gleichmäßige Lautstärke.
+STUDIO = ("highpass=f=75,equalizer=f=170:t=q:w=1:g=1.5,equalizer=f=400:t=q:w=1.2:g=-1.5,"
+          "equalizer=f=3500:t=q:w=1:g=2.5,deesser=i=0.3,"
+          "acompressor=threshold=-20dB:ratio=3:attack=8:release=120:makeup=2,"
+          "aresample=44100,loudnorm=I=-16:TP=-1.5")
+
+
+def sprechen_lokal(text, tempo, cache):
+    """Kostenlose deutsche Stimme 'Thorsten', läuft ohne Internet."""
+    hier = Path(__file__).parent
+    if not (hier / ".stimmen/thorsten/fertig").exists():
+        raise StimmeFehler("Lokale Stimme fehlt. Einmal ausführen: bash buero/stimme_einrichten.sh")
+    cache = Path(cache); cache.mkdir(parents=True, exist_ok=True)
+    key = hashlib.sha256(f"thorsten|{tempo}|{STUDIO}|{text}".encode()).hexdigest()[:16]
+    wav, js = cache / f"{key}.wav", cache / f"{key}.json"
+    if not (wav.exists() and js.exists()):
+        roh = cache / f"{key}.roh.wav"
+        r = subprocess.run([str(hier / ".stimmen/venv/bin/python"), str(hier / "stimme_lokal.py")],
+                           input=json.dumps(dict(text=text, tempo=tempo, wav=str(roh))),
+                           capture_output=True, text=True)
+        if r.returncode:
+            raise StimmeFehler(f"Lokale Stimme: {r.stderr[-500:]}")
+        f = subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(roh), "-af", STUDIO, "-ar", "44100", str(wav)],
+                           capture_output=True, text=True)
+        if f.returncode:
+            raise StimmeFehler(f"Nachbearbeitung: {f.stderr[-500:]}")
+        roh.unlink()
+        js.write_text(r.stdout.strip().splitlines()[-1])
+    return wav, woerter_aus_saetzen(json.loads(js.read_text()))
 
 
 def sprechen(text, stimme_id, cache):
