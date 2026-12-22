@@ -30,6 +30,10 @@ def eintragen(vid, was, ok, notiz):
     o, d = ordner_von(vid), stand(vid)
     if was == "mensch" and not all(d.get(k, {}).get("ok") for k in ("rechte", "qualitaet")):
         raise ValueError("Erst müssen Rechte und Qualität für diese Fassung geprüft sein.")
+    if ok and was in ("rechte", "mensch"):
+        b = json.loads((o / "drehbuch.json").read_text("utf-8"))
+        if b.get("art") == "clip" and not b.get("erlaubnis"):
+            raise ValueError("Fremde Aufnahme ohne eingetragene Erlaubnis.")
     if was != "mensch":
         d.pop("mensch", None)
     d[was] = dict(ok=ok, notiz=notiz, abdruck=abdruck(o),

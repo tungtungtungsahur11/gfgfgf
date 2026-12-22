@@ -3,7 +3,7 @@ from http.server import BaseHTTPRequestHandler, HTTPServer
 from pathlib import Path
 import pytest
 sys.path.insert(0, str(Path(__file__).parents[1]))
-import freigabe, gedaechtnis as g, hochladen as h, schneiden as s, ton
+import clips, freigabe, gedaechtnis as g, hochladen as h, schneiden as s, ton
 
 
 @pytest.fixture(autouse=True)
@@ -121,3 +121,28 @@ def test_woerter_bleiben_in_ihrem_satz():
     w = ton.woerter_aus_saetzen([("Hallo du.", 0, 1), ("Und tschüss.", 1.2, 2)])
     assert [x[0] for x in w] == ["Hallo", "du.", "Und", "tschüss."]
     assert w[1][2] == pytest.approx(1) and w[2][1] == 1.2 and w[3][2] == pytest.approx(2)
+
+
+def test_zeiten():
+    assert clips.sekunden("1:02:30") == 3750 and clips.sekunden("12:30.5") == 750.5
+    with pytest.raises(ValueError):
+        clips.sekunden("abc")
+
+
+def test_ausschnitt_schneidet_keine_woerter_an():
+    w = [["eins", 1, 1.4], ["zwei.", 1.5, 2], ["drei", 3, 3.5]]
+    a, b, x = clips.ausschnitt(w, 1.1, 2.5)
+    assert a == pytest.approx(.88) and b == pytest.approx(2.3) and [i[0] for i in x] == ["eins", "zwei."]
+    with pytest.raises(ValueError):
+        clips.ausschnitt(w, 5, 6)
+    with pytest.raises(ValueError):
+        clips.ausschnitt(w, 2, 1)
+
+
+def test_clip_ohne_erlaubnis_bleibt_gesperrt(buero):
+    (buero / "drehbuch.json").write_text(json.dumps({"art": "clip", "erlaubnis": ""}))
+    with pytest.raises(ValueError, match="Erlaubnis"):
+        freigabe.eintragen("v1", "rechte", True, "")
+    (buero / "drehbuch.json").write_text(json.dumps({"art": "clip", "erlaubnis": "Zusage per Mail"}))
+    frei()
+    assert freigabe.ist_frei("v1")

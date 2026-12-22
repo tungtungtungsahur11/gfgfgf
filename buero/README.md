@@ -16,6 +16,7 @@
 ## Benutzen
 - `/schicht klein Thema`: 6 Agenten, 1 Video
 - `/schicht gross Thema`: alle 20, bis zu 3 Videos
+- `/schicht clips NAME DATEI`: Highlights aus einer langen Aufnahme mit Originalton. Freigabe nur mit eingetragener Erlaubnis des Urhebers
 - `/schicht zahlen`: Aufrufe eintragen, damit das Büro dazulernt
 
 Das Thema steht in `kanal.json`. Neue Kollegen: eine Datei in `.claude/agents/` anlegen und in `.claude/skills/schicht/SKILL.md` einplanen.

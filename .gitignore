@@ -3,3 +3,4 @@ __pycache__/
 buero/videos/*/video.mp4
 buero/videos/*/.stimme/
 buero/.stimmen/
+buero/quellen/
