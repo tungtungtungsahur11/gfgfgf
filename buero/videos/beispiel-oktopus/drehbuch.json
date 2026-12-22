@@ -1,0 +1,17 @@
+{
+  "titel": "Dieses Tier hat 3 Herzen",
+  "stil": "erklaerend",
+  "musik": "neugierig",
+  "muster": [],
+  "szenen": [
+    {"ueberschrift": "Dieses Tier hat drei Herzen", "emoji": "🐙", "text": "Dieses Tier hat drei Herzen. Und das ist noch nicht das Verrückteste."},
+    {"ueberschrift": "Herz 1 und 2", "emoji": "🫀", "text": "Zwei Herzen pumpen das Blut nur durch die Kiemen."},
+    {"ueberschrift": "Herz 3", "emoji": "💪", "text": "Das dritte versorgt den ganzen restlichen Körper."},
+    {"ueberschrift": "Blaues Blut", "emoji": "💙", "farben": ["#03045e", "#00b4d8"], "text": "Und das Blut ist blau, weil Kupfer darin steckt statt Eisen."},
+    {"ueberschrift": "Welches Tier als Nächstes?", "emoji": "👇", "text": "Welches Tier soll als Nächstes dran sein?"}
+  ],
+  "titelbild": {"text": "3 Herzen, blaues Blut", "emoji": "🐙"},
+  "beschreibung": "Oktopusse sind einfach anders gebaut 🐙",
+  "hashtags": ["#wissen", "#tiere", "#oktopus"],
+  "quellen": []
+}

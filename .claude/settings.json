@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "ask": [
+      "Bash(python3 buero/freigabe.py freigeben:*)",
+      "Bash(python3 buero/hochladen.py:*)"
+    ]
+  }
+}
